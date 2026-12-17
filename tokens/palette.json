@@ -5,9 +5,9 @@
   "version": "0.1.0",
   "description": "Pelagic Glass — Translucent ocean slate & liquid frosted glass with multi-species layered shark icons for bilingual Markdown reading and writing.",
   "typography": {
-    "readingFont": "\"Inter\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\", \"Microsoft YaHei UI\", -apple-system, BlinkMacSystemFont, sans-serif",
-    "headingFont": "\"Inter\", \"Segoe UI\", \"PingFang SC\", \"Noto Sans SC\", \"Microsoft YaHei UI\", -apple-system, BlinkMacSystemFont, sans-serif",
-    "monoFont": "\"JetBrains Mono\", \"Cascadia Code\", Consolas, \"SFMono-Regular\", Menlo, \"Noto Sans SC\", monospace",
+    "readingFont": "\"Inter\", \"HarmonyOS Sans SC\", \"MiSans\", \"PingFang SC\", \"Noto Sans SC\", \"Segoe UI\", \"Microsoft YaHei UI\", -apple-system, BlinkMacSystemFont, sans-serif",
+    "headingFont": "\"Inter\", \"HarmonyOS Sans SC\", \"MiSans\", \"PingFang SC\", \"Noto Sans SC\", \"Segoe UI\", \"Microsoft YaHei UI\", -apple-system, BlinkMacSystemFont, sans-serif",
+    "monoFont": "\"iA Writer Mono V Regular\", \"iA Writer Mono\", \"JetBrains Mono\", \"Cascadia Code\", \"Paper Mono\", \"Departure Mono\", Consolas, \"SFMono-Regular\", Menlo, \"Noto Sans SC\", monospace",
     "fontSize": "16px",
     "lineHeight": 1.75,
     "contentWidth": "760px",
@@ -57,7 +57,7 @@
     "chromeText": "#243042",
     "chromeShadow": "rgba(27, 36, 50, 0.08)",
     "dotGrid": "rgba(62, 99, 139, 0.065)",
-    "dotsColors": ["#5D7198", "#3E638B", "#2B5C9E"],
+    "dotsColors": ["#2B5C9E", "#3E638B", "#5282B8"],
     "glass": {
       "ambient": "radial-gradient(960px 560px at 14% 8%, rgba(255, 255, 255, 0.55), transparent 58%), radial-gradient(820px 520px at 88% 88%, rgba(164, 190, 224, 0.36), transparent 60%)",
       "bg": "rgba(255, 255, 255, 0.48)",

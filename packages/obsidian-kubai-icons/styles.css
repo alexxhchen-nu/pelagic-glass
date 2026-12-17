@@ -89,11 +89,19 @@
   padding: 2px 8px;
   border-radius: 99px;
   background-color: var(--kubai-glass-bg, rgba(255, 255, 255, 0.55));
-  border: 1px solid var(--kubai-glass-border, rgba(178, 198, 224, 0.55));
+  border: 1px solid color-mix(in srgb, var(--kubai-pulse-accent, var(--interactive-accent, #2b5c9e)) 34%, var(--kubai-glass-border, rgba(178, 198, 224, 0.55)));
   box-shadow: inset 0 1px 0 var(--kubai-glass-specular-top, rgba(255, 255, 255, 0.85));
-  color: var(--text-muted, #536278);
+  color: var(--kubai-pulse-accent, var(--text-accent, var(--interactive-accent, #2b5c9e)));
   font-size: 12px;
+  font-weight: 500;
   line-height: 1;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.kubai-status-pulse[data-pulse-state="writing"],
+.kubai-status-pulse[data-pulse-state="saved"] {
+  background-color: color-mix(in srgb, var(--kubai-pulse-accent, var(--interactive-accent, #2b5c9e)) 11%, var(--kubai-glass-bg, rgba(255, 255, 255, 0.58)));
+  border-color: color-mix(in srgb, var(--kubai-pulse-accent, var(--interactive-accent, #2b5c9e)) 48%, var(--kubai-glass-border, rgba(178, 198, 224, 0.55)));
 }
 
 .kubai-status-pulse-text {

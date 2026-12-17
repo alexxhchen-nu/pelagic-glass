@@ -96,9 +96,9 @@
   --callout-summary-legacy: 53, 110, 140;
   --callout-bug-rgb: 158, 75, 90;
 
-  --font-text-theme: "Inter", "Segoe UI", "PingFang SC", "Noto Sans SC", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-interface-theme: "Inter", "Segoe UI", "PingFang SC", "Noto Sans SC", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-monospace-theme: "JetBrains Mono", "Cascadia Code", Consolas, "SFMono-Regular", Menlo, "Noto Sans SC", monospace;
+  --font-text-theme: "Inter", "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Noto Sans SC", "Segoe UI", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-interface-theme: "Inter", "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Noto Sans SC", "Segoe UI", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-monospace-theme: "iA Writer Mono V Regular", "iA Writer Mono", "JetBrains Mono", "Cascadia Code", "Paper Mono", "Departure Mono", Consolas, "SFMono-Regular", Menlo, "Noto Sans SC", monospace;
   --font-text-size: 16px;
   --line-height-normal: 1.75;
   --file-line-width: 760px;
@@ -107,6 +107,10 @@
   --radius-l: 14px;
   --kubai-dot-grid: rgba(62, 99, 139, 0.065);
   --kubai-icon-primary: #5D7198;
+  --kubai-pulse-accent: #2B5C9E;
+  --kubai-dots-c1: #2B5C9E;
+  --kubai-dots-c2: #3E638B;
+  --kubai-dots-c3: #5282B8;
   --kubai-glass-bg: rgba(255, 255, 255, 0.48);
   --kubai-glass-bg-strong: rgba(255, 255, 255, 0.62);
   --kubai-glass-chrome: rgba(244, 249, 255, 0.46);
@@ -278,9 +282,9 @@
   --callout-summary-legacy: 110, 179, 209;
   --callout-bug-rgb: 214, 122, 140;
 
-  --font-text-theme: "Inter", "Segoe UI", "PingFang SC", "Noto Sans SC", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-interface-theme: "Inter", "Segoe UI", "PingFang SC", "Noto Sans SC", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-monospace-theme: "JetBrains Mono", "Cascadia Code", Consolas, "SFMono-Regular", Menlo, "Noto Sans SC", monospace;
+  --font-text-theme: "Inter", "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Noto Sans SC", "Segoe UI", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-interface-theme: "Inter", "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Noto Sans SC", "Segoe UI", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-monospace-theme: "iA Writer Mono V Regular", "iA Writer Mono", "JetBrains Mono", "Cascadia Code", "Paper Mono", "Departure Mono", Consolas, "SFMono-Regular", Menlo, "Noto Sans SC", monospace;
   --font-text-size: 16px;
   --line-height-normal: 1.75;
   --file-line-width: 760px;
@@ -289,6 +293,10 @@
   --radius-l: 14px;
   --kubai-dot-grid: rgba(127, 168, 214, 0.065);
   --kubai-icon-primary: #7FA8D6;
+  --kubai-pulse-accent: #8EB7E6;
+  --kubai-dots-c1: #7FA8D6;
+  --kubai-dots-c2: #8EB7E6;
+  --kubai-dots-c3: #B3D1F2;
   --kubai-glass-bg: rgba(20, 29, 44, 0.46);
   --kubai-glass-bg-strong: rgba(24, 34, 52, 0.60);
   --kubai-glass-chrome: rgba(15, 22, 34, 0.48);

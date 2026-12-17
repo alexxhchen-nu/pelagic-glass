@@ -1217,11 +1217,12 @@ export function buildPreviewHtml({ palette, iconsConfig, calloutCraftMap, motion
       gap: 7px;
       padding: 3px 10px;
       border-radius: 99px;
-      background: var(--glass-bg-strong);
-      border: 1px solid var(--glass-border);
+      background: color-mix(in srgb, var(--pulse-accent, var(--accent)) 10%, var(--glass-bg-strong));
+      border: 1px solid color-mix(in srgb, var(--pulse-accent, var(--accent)) 36%, var(--glass-border));
       box-shadow: inset 0 1px 0 var(--glass-spec-top);
-      color: var(--heading);
+      color: var(--pulse-accent, var(--accent));
       font-weight: 500;
+      transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
     }
 
     @media (max-width: 860px) {
@@ -1728,11 +1729,47 @@ ${motionBundleJs}
       let morphKind = "wave";
       let resetTimer = null;
       let gallerySpecies = "mixed";
+      let activeArtColor = "school";
       let artAnimated = false;
       const folderState = { g1: true, g2: true };
 
+      function buildSpeciesDotsRamp(hex, isDark) {
+        const clean = (hex || "").replace("#", "");
+        if (clean.length !== 6) return isDark ? darkDots : lightDots;
+        const r = parseInt(clean.slice(0, 2), 16);
+        const g = parseInt(clean.slice(2, 4), 16);
+        const b = parseInt(clean.slice(4, 6), 16);
+        const mix = (tr, tg, tb, t) =>
+          "rgb(" +
+          Math.round(r + (tr - r) * t) + ", " +
+          Math.round(g + (tg - g) * t) + ", " +
+          Math.round(b + (tb - b) * t) + ")";
+        return [
+          "rgb(" + r + ", " + g + ", " + b + ")",
+          isDark ? mix(224, 240, 255, 0.24) : mix(18, 42, 74, 0.16),
+          isDark ? mix(242, 248, 255, 0.46) : mix(220, 236, 255, 0.34),
+        ];
+      }
+
       function currentDotsColors() {
-        return root.getAttribute("data-theme") === "dark" ? darkDots : lightDots;
+        const isDark = root.getAttribute("data-theme") === "dark";
+        if (activeArtColor === "school") {
+          return isDark ? darkDots : lightDots;
+        }
+        return buildSpeciesDotsRamp(speciesHex(activeArtColor), isDark);
+      }
+
+      function syncPulseAndDotsColors() {
+        const colors = currentDotsColors();
+        dotsHandles.forEach((entry) => {
+          if (!entry.customHex) entry.handle.setColors(colors);
+        });
+        statusHandle?.setColors(colors);
+        labHandle?.setColors(colors);
+        const pulsePill = document.getElementById("statusPulseHost")?.closest(".status-pulse");
+        if (pulsePill) {
+          pulsePill.style.setProperty("--pulse-accent", colors[0]);
+        }
       }
 
       function speciesHex(key) {
@@ -1776,7 +1813,7 @@ ${motionBundleJs}
             input: el.hasAttribute("data-dots-input") ? Number(el.getAttribute("data-dots-input")) : 0.5,
             colors: customHex ? [customHex] : colors,
           });
-          dotsHandles.push(handle);
+          dotsHandles.push({ handle, customHex });
         });
 
         const pulseHost = document.getElementById("statusPulseHost");
@@ -1789,6 +1826,10 @@ ${motionBundleJs}
             colors,
             ariaLabel: "Writing pulse",
           });
+          const pulsePill = pulseHost.closest(".status-pulse");
+          if (pulsePill) {
+            pulsePill.style.setProperty("--pulse-accent", colors[0]);
+          }
         }
 
         const cLight = document.getElementById("compareLightDots");
@@ -1942,10 +1983,7 @@ ${motionBundleJs}
           const iconHost = c.querySelector("[data-shark-pose]");
           if (iconHost) iconHost.setAttribute("data-shark-fixed-color", hex);
         });
-        const colors = currentDotsColors();
-        dotsHandles.forEach((h) => h.setColors(colors));
-        statusHandle?.setColors(colors);
-        labHandle?.setColors(colors);
+        syncPulseAndDotsColors();
         artHandle?.setDark(mode === "dark");
         mountAllSharks();
       }
@@ -2004,10 +2042,12 @@ ${motionBundleJs}
       }
 
       function setArtColor(colorKey) {
+        activeArtColor = colorKey;
         document.querySelectorAll("[data-set-shark-color]").forEach((b) => {
           b.classList.toggle("is-active", b.getAttribute("data-set-shark-color") === colorKey);
         });
         artHandle?.setColor(colorKey);
+        syncPulseAndDotsColors();
       }
 
       function toggleSwim() {

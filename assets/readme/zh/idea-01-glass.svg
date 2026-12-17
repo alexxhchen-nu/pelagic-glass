@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-labelledby="t d" fill="none">
+  <title id="t">01 光学液态磨砂玻璃层叠</title>
+  <desc id="d">从海岩底色、22px 磨砂玻璃到 1px 高光棱线的三层半透明深度叠放。</desc>
+<rect x="1" y="1" width="398" height="238" rx="18" fill="#E6EDF6" stroke="#BAC8D9" stroke-width="1.5"/>
+  <defs>
+    <linearGradient id="i1-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.62"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(295 130) rotate(-24) scale(0.72)" opacity="0.18">
+    <defs>
+      <pattern id="i1d" width="12" height="12" patternUnits="userSpaceOnUse">
+        <circle cx="6" cy="6" r="3.4" fill="#3E638B"/>
+      </pattern>
+    </defs>
+    <g fill="url(#i1d)">
+      <path d="M135 0 C104 -32 45 -40 -14 -24 C-60 -14 -92 -8 -116 0 C-92 8 -60 14 -14 24 C45 40 104 32 135 0 Z"/>
+      <path d="M32 -14 Q6 -74 -44 -92 Q-26 -42 -14 -18 Z"/>
+      <path d="M32 14 Q6 74 -44 92 Q-26 42 -14 18 Z"/>
+      <path d="M-108 0 Q-146 -42 -176 -60 Q-148 -18 -136 0 Q-148 18 -172 54 Q-142 36 -108 0 Z"/>
+    </g>
+  </g>
+  <rect x="34" y="30" width="248" height="122" rx="14" fill="#DCE6F3" stroke="#BAC9DC" stroke-width="1.4"/>
+  <text x="52" y="58" font-family="'iA Writer Mono V Regular', 'iA Writer Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans SC', monospace" font-size="15" font-weight="600" fill="#536278">1 · 远洋海岩底板 #E6EDF6</text>
+  <rect x="64" y="68" width="256" height="122" rx="14" fill="url(#i1-g)" stroke="#FFFFFF" stroke-width="1.6"/>
+  <text x="84" y="98" font-family="'iA Writer Mono V Regular', 'iA Writer Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans SC', monospace" font-size="15" font-weight="600" fill="#3E638B">2 · 22px 液态磨砂模糊</text>
+  <rect x="96" y="108" width="270" height="104" rx="14" fill="#FFFFFF" fill-opacity="0.94" stroke="#3E638B" stroke-opacity="0.32" stroke-width="1.4"/>
+  <g transform="translate(116 126) scale(0.9032)"><defs><linearGradient id="lo-zhi1s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8098B2"/><stop offset="1" stop-color="#59799B"/></linearGradient><linearGradient id="up-zhi1s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B6C4D3"/><stop offset="1" stop-color="#879EB7"/></linearGradient></defs>
+        <g data-shark-layer="fin">
+          <path d="M8.5 19.4C10.2 10.2 15.8 4.4 21.6 3.5C19.2 9.6 19.6 14.6 22.5 19.4Z" fill="url(#lo-zhi1s)" stroke="#325072" stroke-width="1.2"/>
+          <path d="M11.6 16.2C13 11 16 7.4 19 6.1" stroke="rgba(255,255,255,0.68)" stroke-width="1.2" stroke-linecap="round"/>
+        </g>
+        <g data-shark-layer="wave">
+          <path d="M4.2 20.4Q10.5 17.6 15.8 20.4T26.8 20.4" stroke="url(#up-zhi1s)" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M4.2 20.4Q10.5 17.6 15.8 20.4T26.8 20.4" stroke="#325072" stroke-width="1.15" stroke-linecap="round"/>
+          <path d="M7.2 23.8Q15.5 22.1 23.8 23.8" stroke="#3E638B" stroke-opacity="0.65" stroke-width="1.4" stroke-linecap="round"/>
+        </g></g>
+  <text x="154" y="148" font-family="'Inter', 'HarmonyOS Sans SC', 'MiSans', 'PingFang SC', 'Noto Sans SC', 'Segoe UI', 'Microsoft YaHei UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700" fill="#0E1622">1px 高光棱线</text>
+  <text x="116" y="186" font-family="'Inter', 'HarmonyOS Sans SC', 'MiSans', 'PingFang SC', 'Noto Sans SC', 'Segoe UI', 'Microsoft YaHei UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#536278">浅色与深色双模式自然折射透出</text>
+</svg>

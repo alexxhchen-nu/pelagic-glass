@@ -180,6 +180,10 @@ ${calloutVars}
   --radius-m: ${typo.radiusMd};
   --radius-l: ${typo.radiusLg};${noDots ? "" : `\n  --kubai-dot-grid: ${p.dotGrid};`}
   --kubai-icon-primary: ${p.iconPrimary};
+  --kubai-pulse-accent: ${p.accent};
+  --kubai-dots-c1: ${p.dotsColors[0]};
+  --kubai-dots-c2: ${p.dotsColors[1]};
+  --kubai-dots-c3: ${p.dotsColors[2]};
   --kubai-glass-bg: ${p.glass.bg};
   --kubai-glass-bg-strong: ${p.glass.bgStrong};
   --kubai-glass-chrome: ${p.glass.chromeBg};

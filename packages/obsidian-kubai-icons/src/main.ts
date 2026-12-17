@@ -58,8 +58,83 @@ const DEFAULT_SETTINGS: KubaiIconsSettings = {
   artAnimated: false,
 };
 
-const LIGHT_DOTS_COLORS = ["#5D7198", "#3E638B", "#2B5C9E"] as const;
+const LIGHT_DOTS_COLORS = ["#2B5C9E", "#3E638B", "#5282B8"] as const;
 const DARK_DOTS_COLORS = ["#7FA8D6", "#8EB7E6", "#B3D1F2"] as const;
+
+let colorProbeCtx: CanvasRenderingContext2D | null | undefined;
+const colorRgbCache = new Map<string, [number, number, number] | null>();
+
+function parseCssToRgb(
+  doc: Document,
+  cssColor: string
+): [number, number, number] | null {
+  const key = cssColor.trim();
+  if (!key) return null;
+  if (colorRgbCache.has(key)) return colorRgbCache.get(key) ?? null;
+
+  if (colorProbeCtx === undefined) {
+    colorProbeCtx =
+      doc.createElement("canvas").getContext("2d", { willReadFrequently: true }) ??
+      null;
+  }
+  const ctx = colorProbeCtx;
+  if (!ctx) return null;
+
+  ctx.fillStyle = "#000000";
+  ctx.fillStyle = key;
+  const first = ctx.fillStyle;
+  ctx.fillStyle = "#ffffff";
+  ctx.fillStyle = key;
+  if (ctx.fillStyle !== first) {
+    colorRgbCache.set(key, null);
+    return null;
+  }
+
+  ctx.clearRect(0, 0, 1, 1);
+  ctx.fillRect(0, 0, 1, 1);
+  const data = ctx.getImageData(0, 0, 1, 1).data;
+  if (data[3] === 0) {
+    colorRgbCache.set(key, null);
+    return null;
+  }
+  const rgb: [number, number, number] = [data[0], data[1], data[2]];
+  colorRgbCache.set(key, rgb);
+  return rgb;
+}
+
+function mixRgb(
+  a: [number, number, number],
+  b: [number, number, number],
+  t: number
+): [number, number, number] {
+  return [
+    Math.round(a[0] + (b[0] - a[0]) * t),
+    Math.round(a[1] + (b[1] - a[1]) * t),
+    Math.round(a[2] + (b[2] - a[2]) * t),
+  ];
+}
+
+function rgbCss(rgb: [number, number, number]): string {
+  return `rgb(${rgb[0]}, ${rgb[1]}, ${rgb[2]})`;
+}
+
+function buildTonalRamp(
+  baseRgb: [number, number, number],
+  isDark: boolean
+): readonly string[] {
+  const c1 = rgbCss(baseRgb);
+  const c2 = rgbCss(
+    isDark
+      ? mixRgb(baseRgb, [224, 240, 255], 0.24)
+      : mixRgb(baseRgb, [18, 42, 74], 0.16)
+  );
+  const c3 = rgbCss(
+    isDark
+      ? mixRgb(baseRgb, [242, 248, 255], 0.46)
+      : mixRgb(baseRgb, [220, 236, 255], 0.34)
+  );
+  return [c1, c2, c3];
+}
 
 interface ReplacedSvgRecord {
   hostSvg: SVGSVGElement;
@@ -142,7 +217,11 @@ function parseDotsBlock(source: string): ParsedDotsSpec {
 class DotsBlockChild extends MarkdownRenderChild {
   private handle: DotMatrixHandle | null = null;
 
-  constructor(containerEl: HTMLElement, private mountFn: () => DotMatrixHandle) {
+  constructor(
+    containerEl: HTMLElement,
+    private mountFn: () => DotMatrixHandle,
+    private onUnmount?: (handle: DotMatrixHandle) => void
+  ) {
     super(containerEl);
   }
 
@@ -151,9 +230,18 @@ class DotsBlockChild extends MarkdownRenderChild {
   }
 
   onunload(): void {
-    this.handle?.destroy();
-    this.handle = null;
+    if (this.handle) {
+      this.onUnmount?.(this.handle);
+      this.handle.destroy();
+      this.handle = null;
+    }
   }
+}
+
+interface DotsBlockRecord {
+  el: HTMLElement;
+  handle: DotMatrixHandle;
+  override?: string;
 }
 
 export default class KubaiSlateIconsPlugin extends Plugin {
@@ -162,6 +250,7 @@ export default class KubaiSlateIconsPlugin extends Plugin {
   private refreshTimer: number | null = null;
   private replacedSvgs = new Map<SVGSVGElement, ReplacedSvgRecord>();
   private injectedExplorerNodes = new Set<HTMLElement>();
+  private dotsBlockRecords: DotsBlockRecord[] = [];
 
   private statusBarEl: HTMLElement | null = null;
   private statusTextEl: HTMLElement | null = null;
@@ -195,18 +284,26 @@ export default class KubaiSlateIconsPlugin extends Plugin {
       }
       sub.createSpan({ text: `${spec.lattice} · ${spec.dot}` });
 
-      const child = new DotsBlockChild(card, () =>
-        mountDotMatrix(visual, {
-          pattern: spec.pattern,
-          lattice: spec.lattice,
-          dot: spec.dot,
-          size: spec.size,
-          speed: spec.speed,
-          input: spec.progress ?? 0.5,
-          colors: this.resolveDotsColors(spec.color),
-          reducedMotion: this.isMotionReduced(),
-          ariaLabel: spec.label,
-        })
+      const child = new DotsBlockChild(
+        card,
+        () => {
+          const handle = mountDotMatrix(visual, {
+            pattern: spec.pattern,
+            lattice: spec.lattice,
+            dot: spec.dot,
+            size: spec.size,
+            speed: spec.speed,
+            input: spec.progress ?? 0.5,
+            colors: this.resolveDotsColors(spec.color),
+            reducedMotion: this.isMotionReduced(),
+            ariaLabel: spec.label,
+          });
+          this.dotsBlockRecords.push({ el: card, handle, override: spec.color });
+          return handle;
+        },
+        (handle) => {
+          this.dotsBlockRecords = this.dotsBlockRecords.filter((rec) => rec.handle !== handle);
+        }
       );
       ctx.addChild(child);
     });
@@ -226,7 +323,7 @@ export default class KubaiSlateIconsPlugin extends Plugin {
     );
     this.registerEvent(
       this.app.workspace.on("css-change", () => {
-        this.statusHandle?.setColors(this.resolveDotsColors());
+        this.syncPulseAndDotsColors();
         this.artHandle?.setDark(document.body.classList.contains("theme-dark"));
         this.restoreAll();
         this.applyAll();
@@ -246,6 +343,7 @@ export default class KubaiSlateIconsPlugin extends Plugin {
       this.refreshTimer = null;
     }
     this.teardownStatusPulse();
+    this.dotsBlockRecords = [];
     this.teardownArtOverlay();
     this.observer?.disconnect();
     this.observer = null;
@@ -263,6 +361,7 @@ export default class KubaiSlateIconsPlugin extends Plugin {
     this.teardownArtOverlay();
     this.applyAll();
     this.setupStatusPulse();
+    this.syncPulseAndDotsColors();
     this.setupArtOverlay();
   }
 
@@ -280,11 +379,55 @@ export default class KubaiSlateIconsPlugin extends Plugin {
     return isDark ? entry.dark : entry.light;
   }
 
+  private resolveThemeAccentHex(): string | null {
+    const style = getComputedStyle(document.body);
+    const props = [
+      "--interactive-accent",
+      "--color-accent",
+      "--text-accent",
+      "--kubai-pulse-accent",
+    ];
+    for (const prop of props) {
+      const val = style.getPropertyValue(prop).trim();
+      if (val && parseCssToRgb(document, val)) {
+        return val;
+      }
+    }
+    return null;
+  }
+
   private resolveDotsColors(override?: string): readonly string[] {
     if (override) return [override];
-    return document.body.classList.contains("theme-dark")
-      ? DARK_DOTS_COLORS
-      : LIGHT_DOTS_COLORS;
+    const isDark = document.body.classList.contains("theme-dark");
+
+    if (this.settings.artSharkColor !== "school") {
+      const entry =
+        SHARK_SPECIES_PALETTE[this.settings.artSharkColor] ||
+        SHARK_SPECIES_PALETTE.blue;
+      const speciesHex = isDark ? entry.dark : entry.light;
+      const rgb = parseCssToRgb(document, speciesHex);
+      if (rgb) return buildTonalRamp(rgb, isDark);
+    }
+
+    const themeAccent = this.resolveThemeAccentHex();
+    if (themeAccent) {
+      const rgb = parseCssToRgb(document, themeAccent);
+      if (rgb) return buildTonalRamp(rgb, isDark);
+    }
+
+    return isDark ? DARK_DOTS_COLORS : LIGHT_DOTS_COLORS;
+  }
+
+  private syncPulseAndDotsColors(): void {
+    const colors = this.resolveDotsColors();
+    this.statusHandle?.setColors(colors);
+    this.statusBarEl?.style.setProperty("--kubai-pulse-accent", colors[0]);
+    this.dotsBlockRecords = this.dotsBlockRecords.filter((rec) => rec.el.isConnected);
+    for (const rec of this.dotsBlockRecords) {
+      if (!rec.override) {
+        rec.handle.setColors(colors);
+      }
+    }
   }
 
   private setupStatusPulse(): void {
@@ -292,19 +435,22 @@ export default class KubaiSlateIconsPlugin extends Plugin {
 
     const item = this.addStatusBarItem();
     item.addClass("kubai-status-pulse");
+    item.setAttribute("data-pulse-state", "idle");
     const visual = item.createSpan();
     const label = item.createSpan({ cls: "kubai-status-pulse-text", text: "Idle" });
 
     this.statusBarEl = item;
     this.statusTextEl = label;
     this.statusState = "idle";
+    const colors = this.resolveDotsColors();
+    item.style.setProperty("--kubai-pulse-accent", colors[0]);
     this.statusHandle = mountDotMatrix(visual, {
       pattern: "breathe",
       lattice: "circle",
       dot: "round",
       size: 16,
       maxDensity: 5,
-      colors: this.resolveDotsColors(),
+      colors,
       reducedMotion: this.isMotionReduced(),
       ariaLabel: "Writing pulse",
     });
@@ -351,6 +497,7 @@ export default class KubaiSlateIconsPlugin extends Plugin {
     if (!this.statusHandle || !this.settings.enableStatusPulse) return;
     if (this.statusState !== "writing") {
       this.statusState = "writing";
+      this.statusBarEl?.setAttribute("data-pulse-state", "writing");
       if (this.statusTextEl) this.statusTextEl.setText("Writing");
       void this.statusHandle.setPattern("typing", this.settings.dotsMorphStyle);
     }
@@ -360,6 +507,7 @@ export default class KubaiSlateIconsPlugin extends Plugin {
   private pulseSaved(): void {
     if (!this.statusHandle || !this.settings.enableStatusPulse) return;
     this.statusState = "saved";
+    this.statusBarEl?.setAttribute("data-pulse-state", "saved");
     if (this.statusTextEl) this.statusTextEl.setText("Saved");
     void this.statusHandle.setPattern("check", this.settings.dotsMorphStyle);
     this.scheduleStatusReset(1100);
@@ -373,6 +521,7 @@ export default class KubaiSlateIconsPlugin extends Plugin {
       this.statusResetTimer = null;
       if (!this.statusHandle) return;
       this.statusState = "idle";
+      this.statusBarEl?.setAttribute("data-pulse-state", "idle");
       if (this.statusTextEl) this.statusTextEl.setText("Idle");
       void this.statusHandle.setPattern("breathe", this.settings.dotsMorphStyle);
     }, delayMs);
