@@ -171,7 +171,7 @@ ${calloutVars}
   --callout-bug-rgb: ${cBug};
 
   --font-text-theme: ${typo.readingFont};
-  --font-interface-theme: ${typo.readingFont};
+  --font-interface-theme: ${typo.interfaceFont || typo.readingFont};
   --font-monospace-theme: ${typo.monoFont};
   --font-text-size: ${typo.fontSize};
   --line-height-normal: ${typo.lineHeight};

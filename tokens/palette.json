@@ -5,9 +5,10 @@
   "version": "0.1.1",
   "description": "Pelagic Glass — Translucent ocean slate & liquid frosted glass with multi-species layered shark icons for bilingual Markdown reading and writing.",
   "typography": {
-    "readingFont": "\"Inter\", \"HarmonyOS Sans SC\", \"MiSans\", \"PingFang SC\", \"Noto Sans SC\", \"Segoe UI\", \"Microsoft YaHei UI\", -apple-system, BlinkMacSystemFont, sans-serif",
-    "headingFont": "\"Inter\", \"HarmonyOS Sans SC\", \"MiSans\", \"PingFang SC\", \"Noto Sans SC\", \"Segoe UI\", \"Microsoft YaHei UI\", -apple-system, BlinkMacSystemFont, sans-serif",
-    "monoFont": "\"iA Writer Mono V Regular\", \"iA Writer Mono\", \"JetBrains Mono\", \"Cascadia Code\", \"Paper Mono\", \"Departure Mono\", Consolas, \"SFMono-Regular\", Menlo, \"Noto Sans SC\", monospace",
+    "interfaceFont": "\"DejaVu Sans\", \"Microsoft YaHei UI\", \"阿里巴巴普惠体 2.0\", \"PingFang SC\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, sans-serif",
+    "readingFont": "\"DejaVu Sans\", \"ABC Areal Superfamily Variable\", \"阿里巴巴普惠体 2.0\", \"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans SC\", \"Lucida Console\", sans-serif",
+    "headingFont": "\"DejaVu Sans\", \"ABC Areal Superfamily Variable\", \"阿里巴巴普惠体 2.0\", \"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans SC\", sans-serif",
+    "monoFont": "\"Lucida Console\", \"JetBrains Mono\", \"iA Writer Mono V Regular\", \"iA Writer Mono\", \"Cascadia Code\", Consolas, \"SFMono-Regular\", Menlo, \"Noto Sans SC\", monospace",
     "fontSize": "16px",
     "lineHeight": 1.75,
     "contentWidth": "760px",

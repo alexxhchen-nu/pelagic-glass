@@ -96,9 +96,9 @@
   --callout-summary-legacy: 53, 110, 140;
   --callout-bug-rgb: 158, 75, 90;
 
-  --font-text-theme: "Inter", "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Noto Sans SC", "Segoe UI", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-interface-theme: "Inter", "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Noto Sans SC", "Segoe UI", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-monospace-theme: "iA Writer Mono V Regular", "iA Writer Mono", "JetBrains Mono", "Cascadia Code", "Paper Mono", "Departure Mono", Consolas, "SFMono-Regular", Menlo, "Noto Sans SC", monospace;
+  --font-text-theme: "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", "Lucida Console", sans-serif;
+  --font-interface-theme: "DejaVu Sans", "Microsoft YaHei UI", "阿里巴巴普惠体 2.0", "PingFang SC", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-monospace-theme: "Lucida Console", "JetBrains Mono", "iA Writer Mono V Regular", "iA Writer Mono", "Cascadia Code", Consolas, "SFMono-Regular", Menlo, "Noto Sans SC", monospace;
   --font-text-size: 16px;
   --line-height-normal: 1.75;
   --file-line-width: 760px;
@@ -282,9 +282,9 @@
   --callout-summary-legacy: 110, 179, 209;
   --callout-bug-rgb: 214, 122, 140;
 
-  --font-text-theme: "Inter", "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Noto Sans SC", "Segoe UI", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-interface-theme: "Inter", "HarmonyOS Sans SC", "MiSans", "PingFang SC", "Noto Sans SC", "Segoe UI", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-monospace-theme: "iA Writer Mono V Regular", "iA Writer Mono", "JetBrains Mono", "Cascadia Code", "Paper Mono", "Departure Mono", Consolas, "SFMono-Regular", Menlo, "Noto Sans SC", monospace;
+  --font-text-theme: "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", "Lucida Console", sans-serif;
+  --font-interface-theme: "DejaVu Sans", "Microsoft YaHei UI", "阿里巴巴普惠体 2.0", "PingFang SC", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-monospace-theme: "Lucida Console", "JetBrains Mono", "iA Writer Mono V Regular", "iA Writer Mono", "Cascadia Code", Consolas, "SFMono-Regular", Menlo, "Noto Sans SC", monospace;
   --font-text-size: 16px;
   --line-height-normal: 1.75;
   --file-line-width: 760px;

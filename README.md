@@ -119,19 +119,20 @@ Pelagic Glass ships with tuned bilingual CJK/Latin defaults in [`tokens/palette.
 
 | Role | Built-in Theme Stack (`tokens/palette.json`) | Notes |
 | --- | --- | --- |
-| 🌊 **UI & Reading** | `Inter`, `HarmonyOS Sans SC`, `MiSans`, `PingFang SC`, `Noto Sans SC`, `Segoe UI`, `Microsoft YaHei UI` | Balanced Latin geometric sans paired with crisp Chinese weights |
-| 💻 **Monospace & Code** | `iA Writer Mono V Regular`, `iA Writer Mono`, `JetBrains Mono`, `Cascadia Code`, `Paper Mono`, `Departure Mono`, `Consolas`, `Noto Sans SC` | Author-friendly prose mono first, crisp developer ligatures second |
+| 🧭 **UI / Interface** | `DejaVu Sans`, `Microsoft YaHei UI`, `阿里巴巴普惠体 2.0`, `PingFang SC`, `Noto Sans SC` | Clean editorial UI chrome across Windows, macOS, and Linux |
+| 📖 **Reading & Text** | `DejaVu Sans`, `ABC Areal Superfamily Variable`, `阿里巴巴普惠体 2.0`, `Microsoft YaHei UI`, `PingFang SC`, `Noto Sans SC`, `Lucida Console` | Crisp technical legibility with warm bilingual CJK weights |
+| 💻 **Monospace & Code** | `Lucida Console`, `JetBrains Mono`, `iA Writer Mono V Regular`, `iA Writer Mono`, `Cascadia Code`, `Consolas`, `Noto Sans SC` | Sharp terminal monospace first, ligatures and writer mono fallback second |
 
 ### 🎯 Copy-ready Obsidian font presets (**Settings -> Appearance -> Font**)
 
-- **🧊 Preset A · Bilingual Modern Glass (Recommended)**
-  - **Interface & Text Font**: `Inter, HarmonyOS Sans SC, MiSans, Noto Sans SC, Segoe UI, Microsoft YaHei UI`
-  - **Monospace Font**: `iA Writer Mono V Regular, Paper Mono, Departure Mono, Consolas`
-  - **Base Font Size**: `16px`
-- **📐 Preset B · Crisp Editorial & Technical**
+- **📐 Preset B · Crisp Editorial & Technical (Built-in Default / Recommended)**
   - **Interface Font**: `DejaVu Sans, Microsoft YaHei UI, 阿里巴巴普惠体 2.0`
   - **Text Font**: `DejaVu Sans, ABC Areal Superfamily Variable, Lucida Console`
   - **Monospace Font**: `Lucida Console, JetBrains Mono, iA Writer Mono V Regular`
+  - **Base Font Size**: `16px`
+- **🧊 Preset A · Bilingual Modern Glass (Alternative)**
+  - **Interface & Text Font**: `Inter, HarmonyOS Sans SC, MiSans, Noto Sans SC, Segoe UI, Microsoft YaHei UI`
+  - **Monospace Font**: `iA Writer Mono V Regular, Paper Mono, Departure Mono, Consolas`
 
 > **💡 Font Tips:** Every preset degrades gracefully to built-in OS fonts (`PingFang SC` on macOS, `Segoe UI` + `Microsoft YaHei UI` on Windows) with zero extra installs. For full optical polish, pair with free open-source families: `Inter`, `HarmonyOS Sans SC`, `MiSans`, `Noto Sans SC`, `iA Writer Mono`, `JetBrains Mono`, `Departure Mono`, and `Alibaba PuHuiTi 2.0`.
 

@@ -119,19 +119,20 @@ Pelagic Glass 已在 [`tokens/palette.json`](tokens/palette.json) 内置中英�
 
 | 用途 | 主题内置默认字体栈（`tokens/palette.json`） | 说明 |
 | --- | --- | --- |
-| 🌊 **界面与正文排版** | `Inter`, `HarmonyOS Sans SC`, `MiSans`, `PingFang SC`, `Noto Sans SC`, `Segoe UI`, `Microsoft YaHei UI` | 英文几何无衬线搭配高可读性中文现代黑体，中英混排字重均衡 |
-| 💻 **等宽代码与写作** | `iA Writer Mono V Regular`, `iA Writer Mono`, `JetBrains Mono`, `Cascadia Code`, `Paper Mono`, `Departure Mono`, `Consolas`, `Noto Sans SC` | 优先使用长文写作舒适的等宽字体，兼顾代码连字显示 |
+| 🧭 **界面与导航** | `DejaVu Sans`, `Microsoft YaHei UI`, `阿里巴巴普惠体 2.0`, `PingFang SC`, `Noto Sans SC` | 清爽利落的跨平台中英混排界面字体栈 |
+| 📖 **正文阅读与标题** | `DejaVu Sans`, `ABC Areal Superfamily Variable`, `阿里巴巴普惠体 2.0`, `Microsoft YaHei UI`, `PingFang SC`, `Noto Sans SC`, `Lucida Console` | 兼顾高辨识度技术排版与舒适中文阅读字重 |
+| 💻 **等宽代码与写作** | `Lucida Console`, `JetBrains Mono`, `iA Writer Mono V Regular`, `iA Writer Mono`, `Cascadia Code`, `Consolas`, `Noto Sans SC` | 经典硬朗等宽代码字体优先，兼顾现代连字与长文写作 |
 
 ### 🎯 可直接复制使用的 Obsidian 字体组合（**设置 -> 外观 -> 字体**）
 
-- **🧊 组合 A · 双语现代磨砂（推荐）**
-  - **界面与正文字体**：`Inter, HarmonyOS Sans SC, MiSans, Noto Sans SC, Segoe UI, Microsoft YaHei UI`
-  - **等宽字体**：`iA Writer Mono V Regular, Paper Mono, Departure Mono, Consolas`
-  - **正文字号**：`16px`
-- **📐 组合 B · 清爽编辑与技术风**
+- **📐 组合 B · 清爽编辑与技术风（内置默认 / 推荐）**
   - **界面字体**：`DejaVu Sans, Microsoft YaHei UI, 阿里巴巴普惠体 2.0`
   - **正文字体**：`DejaVu Sans, ABC Areal Superfamily Variable, Lucida Console`
   - **等宽字体**：`Lucida Console, JetBrains Mono, iA Writer Mono V Regular`
+  - **正文字号**：`16px`
+- **🧊 组合 A · 双语现代磨砂（备选）**
+  - **界面与正文字体**：`Inter, HarmonyOS Sans SC, MiSans, Noto Sans SC, Segoe UI, Microsoft YaHei UI`
+  - **等宽字体**：`iA Writer Mono V Regular, Paper Mono, Departure Mono, Consolas`
 
 > **💡 字体提示**：即使本机未安装任何第三方字体，也会自动回退到系统自带字体（macOS `PingFang SC`，Windows `Segoe UI` + `Microsoft YaHei UI`）。如需获得最佳中英混排观感，推荐安装开源免费字体：`Inter`、`HarmonyOS Sans SC`、`MiSans`、`Noto Sans SC`、`iA Writer Mono`、`JetBrains Mono`、`Departure Mono` 与 `阿里巴巴普惠体 2.0`。
 
