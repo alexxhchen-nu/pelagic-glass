@@ -4,11 +4,14 @@
 
 <h1 align="center">Pelagic Glass</h1>
 
-<p align="center"><strong>Liquid Frosted Glass. Multi-Species Pelagic Icons.</strong><br>液态磨砂玻璃 × 多色鲨鱼宇宙（Obsidian · Typora 2.0 · Typora 1.x）</p>
+<p align="center"><strong>Liquid Frosted Glass. Multi-Species Pelagic Icons.</strong></p>
 
 <p align="center">
-  Translucent ocean-slate plates (`#E6EDF6` / `#111824`) driven by one token source, pairing 12 layered shark poses across 6 species with optional Dots Engine pulse.<br>
-  由单一设计 Token 驱动三端产物：纯 CSS 开箱即用，搭配伴侣插件解锁分层悬停微动效与实时写作脉搏。
+  Translucent ocean-slate plates (<code>#E6EDF6</code> / <code>#111824</code>) driven by one token source, pairing 12 layered shark poses across 6 species with optional Dots Engine pulse.
+</p>
+
+<p align="center">
+  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 <p align="center">
@@ -37,40 +40,34 @@
     <td width="33%" valign="top">
       <a href="#variants"><img src="assets/readme/idea-01-glass.svg" alt="Three translucent frosted glass layers over ocean-slate canvas #E6EDF6 with 22px blur and 1px specular border" width="100%"></a><br>
       <img src="assets/readme/icon-01-glass.svg" width="16" height="16" alt="Liquid frosted glass dorsal fin icon"> <b>01 · Optical Liquid Glass</b><br>
-      `22px` frosted blur + `1px` specular edges over `#E6EDF6` / `#111824` slate.<br>
-      通透磨砂玻璃层叠，底层鲨群水印自然透出。
+      <code>22px</code> frosted blur + <code>1px</code> specular edges over <code>#E6EDF6</code> / <code>#111824</code> slate.
     </td>
     <td width="33%" valign="top">
       <a href="#icons"><img src="assets/readme/idea-02-sharks.svg" alt="Specimen wall showing 6 layered shark poses across Blue, Reef, Amber, Coral, Indigo, and Silver species" width="100%"></a><br>
       <img src="assets/readme/icon-02-sharks.svg" width="16" height="16" alt="Breach shark species icon"> <b>02 · 12 × 6 Shark Taxonomy</b><br>
-      12 Kubai-layered poses color-coded into 6 pelagic shark species.<br>
-      12 款分层鲨鱼姿态 × 6 种远洋物种色阶编码信息语义。
+      12 Kubai-layered poses color-coded into 6 pelagic shark species.
     </td>
     <td width="33%" valign="top">
       <a href="#variants"><img src="assets/readme/idea-03-variants.svg" alt="Comparison between Standard edition with dot matrix and Pure Glass zero-dots edition" width="100%"></a><br>
       <img src="assets/readme/icon-03-variants.svg" width="16" height="16" alt="Sleeping mako silver shark icon"> <b>03 · Standard or Pure Glass</b><br>
-      Ship both **Standard** (dots + watermark) and **Pure (`-nodots`)** builds.<br>
-      同时提供带点阵水印标准版与零点阵纯净磨砂版。
+      Ship both <strong>Standard</strong> (dots + watermark) and <strong>Pure (<code>-nodots</code>)</strong> builds.
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
       <a href="#icons"><img src="assets/readme/idea-04-callouts.svg" alt="Stacked Obsidian callout cards with aligned 5-dot fade rails and 28 official aliases" width="100%"></a><br>
       <img src="assets/readme/icon-04-callouts.svg" width="16" height="16" alt="Sonar reef jade shark icon"> <b>04 · 28 Official Callouts</b><br>
-      All 13 Obsidian families & aliases with header-aligned fade dot rails.<br>
-      全覆盖 13 大家族 28 个别名，附齐平渐隐点阵竖条与折合背鳍。
+      All 13 Obsidian families & aliases with header-aligned fade dot rails.
     </td>
     <td width="33%" valign="top">
       <a href="#install"><img src="assets/readme/idea-05-fallback.svg" alt="Two-tier handoff diagram from Pure CSS :not(.kubai-icon) fallback to Companion Motion Plugin" width="100%"></a><br>
       <img src="assets/readme/icon-05-fallback.svg" width="16" height="16" alt="Circle leopard amber shark icon"> <b>05 · Zero-Conflict Handoff</b><br>
-      Pure CSS works standalone; companion plugin upgrades SVGs live.<br>
-      纯 CSS 零依赖兜底，启用插件自动让位升级悬停动效。
+      Pure CSS works standalone; companion plugin upgrades SVGs live.
     </td>
     <td width="33%" valign="top">
       <a href="#architecture"><img src="assets/readme/idea-06-pipeline.svg" alt="Single tokens directory compiling into Obsidian, Typora 2.0 TOML, and Typora 1.x CSS" width="100%"></a><br>
       <img src="assets/readme/icon-06-pipeline.svg" width="16" height="16" alt="Hammerhead coral shark icon"> <b>06 · One Token Source</b><br>
-      2 JSON token files emit 23 verified outputs across 3 editors.<br>
-      一套 Token 同步生成 Obsidian、Typora 2.0 与 Typora 1.x 全部产物。
+      2 JSON token files emit 23 verified outputs across 3 editors.
     </td>
   </tr>
 </table>
