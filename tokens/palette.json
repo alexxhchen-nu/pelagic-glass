@@ -2,7 +2,7 @@
   "$schema": "./palette.schema.json",
   "name": "Pelagic Glass",
   "author": "Xiaohan Chen (@_axchen_)",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pelagic Glass — Translucent ocean slate & liquid frosted glass with multi-species layered shark icons for bilingual Markdown reading and writing.",
   "typography": {
     "readingFont": "\"Inter\", \"HarmonyOS Sans SC\", \"MiSans\", \"PingFang SC\", \"Noto Sans SC\", \"Segoe UI\", \"Microsoft YaHei UI\", -apple-system, BlinkMacSystemFont, sans-serif",

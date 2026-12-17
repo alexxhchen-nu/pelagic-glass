@@ -1,6 +1,6 @@
 {
   "name": "pelagic-glass",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "Pelagic Glass — Multi-species shark & liquid frosted glass themes for Typora 2.0, Typora 1.x, and Obsidian, powered by Kubai Icons grammar and Dots Engine.",

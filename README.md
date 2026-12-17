@@ -20,12 +20,12 @@
   <a href="#variants"><b>🫧 Variants</b></a> ·
   <a href="#icons"><b>🦈 Icon System</b></a> ·
   <a href="#architecture"><b>🏗️ Architecture</b></a> ·
-  <a href="https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0"><b>📦 Releases</b></a>
+  <a href="https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1"><b>📦 Releases</b></a>
 </p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
-  <a href="https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/release-v0.1.0-3E638B.svg" alt="release v0.1.0"></a>
+  <a href="https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1"><img src="https://img.shields.io/badge/release-v0.1.1-3E638B.svg" alt="release v0.1.1"></a>
   <img src="https://img.shields.io/badge/platforms-Obsidian%20%7C%20Typora%202.0%20%7C%20Typora%201.x-2B7A72.svg" alt="Obsidian, Typora 2.0, and Typora 1.x">
   <img src="https://img.shields.io/badge/dots-Standard%20%7C%20Pure%20Zero--Dots-534E96.svg" alt="Standard and Pure Zero-Dots editions">
 </p>
@@ -75,7 +75,7 @@
 
 🌊 Built-in extras under the hood: **ANKS V2.2** File Explorer semantics (`Core/*`, `Topics/*/raw|sources|knowledge|outputs`, `Sidecar`, `Clippings`, `Now`, `.base`, `.canvas`, `.pdf`), **177** Obsidian & plugin UI icon mappings (including non-`lucide-` native classes, Crisp Launchpad/Tempo/Pulse/Now, and BRAT), `prefers-reduced-motion` support, and a live hot-reload preview studio.
 
-> **✅ Status:** [`v0.1.0`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0) is published with pre-built assets (`23` verified build outputs, companion Obsidian plugin, BRAT-compatible root [`theme.css`](theme.css) + [`manifest.json`](manifest.json)). Typora 2.0 files validate cleanly against the official [`schemas/typora-theme-1.json`](schemas/typora-theme-1.json) spec; both Standard and Pure Glass (`-nodots`) builds are included in every release archive.
+> **✅ Status:** [`v0.1.1`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1) is published with pre-built assets (`23` verified build outputs, companion Obsidian plugin, BRAT-compatible root [`theme.css`](theme.css) + [`manifest.json`](manifest.json)). Typora 2.0 files validate cleanly against the official [`schemas/typora-theme-1.json`](schemas/typora-theme-1.json) spec; both Standard and Pure Glass (`-nodots`) builds are included in every release archive.
 
 <a id="install"></a>
 ## 🚀 Install
@@ -83,7 +83,7 @@
 Hand this prompt to your coding agent:
 
 ```text
-Clone or download https://github.com/alexxhchen-nu/pelagic-glass (v0.1.0),
+Clone or download https://github.com/alexxhchen-nu/pelagic-glass (v0.1.1),
 verify with scripts/verify.mjs, and install Pelagic Glass into Typora themes
 and/or my Obsidian vault using scripts/install-local.mjs.
 ```
@@ -93,7 +93,7 @@ Or install manually in under 2 minutes:
 ### 🟣 Obsidian (BRAT or Release ZIP)
 
 1. **⚡ Via BRAT (recommended for updates)**: open **Settings -> Community plugins -> BRAT -> Add Beta Theme** and enter `alexxhchen-nu/pelagic-glass`.
-2. **🎨 Manual Theme install (Standard or Pure Glass)**: download `pelagic-glass-obsidian-theme.zip` (or `pelagic-glass-obsidian-theme-nodots.zip`) from [`v0.1.0`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0), extract into `<vault>/.obsidian/themes/Pelagic Glass/` (or `Pelagic Glass Pure/`), then activate in **Appearance -> Themes**.
+2. **🎨 Manual Theme install (Standard or Pure Glass)**: download `pelagic-glass-obsidian-theme.zip` (or `pelagic-glass-obsidian-theme-nodots.zip`) from [`v0.1.1`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1), extract into `<vault>/.obsidian/themes/Pelagic Glass/` (or `Pelagic Glass Pure/`), then activate in **Appearance -> Themes**.
 3. **🦈 Companion Motion Plugin (optional)**: download `pelagic-glass-obsidian-plugin.zip`, extract into `<vault>/.obsidian/plugins/pelagic-glass-icons/`, and enable **Pelagic Glass Icons** to unlock layered hover micro-motion, theme-synced **Dots Engine** writing pulse, and `` ```dots `` blocks.
 
 ### 📝 Typora 1.x & Typora 2.0
@@ -202,7 +202,7 @@ progress: 100%
 | **🎨 Tokens** | [`tokens/palette.json`](tokens/palette.json) · [`tokens/icons.json`](tokens/icons.json) · [`schemas/typora-theme-1.json`](schemas/typora-theme-1.json) |
 | **🛠️ Builders** | [`scripts/build-themes.mjs`](scripts/build-themes.mjs) · [`scripts/build-plugin.mjs`](scripts/build-plugin.mjs) · [`scripts/verify.mjs`](scripts/verify.mjs) · [`scripts/install-local.mjs`](scripts/install-local.mjs) |
 | **🟣 Obsidian** | [`theme.css`](theme.css) · [`manifest.json`](manifest.json) · [`packages/obsidian-kubai-icons/`](packages/obsidian-kubai-icons/src/main.ts) |
-| **📦 Releases** | [`v0.1.0` Release Assets](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0) · [Issue Tracker](https://github.com/alexxhchen-nu/pelagic-glass/issues) |
+| **📦 Releases** | [`v0.1.1` Release Assets](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1) · [Issue Tracker](https://github.com/alexxhchen-nu/pelagic-glass/issues) |
 | **🙏 Credits** | [Kubai Icons](https://github.com/kubai087/kubai-icons) by [@kubai087](https://github.com/kubai087) (MIT) · [Dots Engine](https://dotsengine.dev/) by Dobroslav Radosavljevič |
 
 ## 📄 License

@@ -20,12 +20,12 @@
   <a href="#variants"><b>🫧 版本矩阵</b></a> ·
   <a href="#icons"><b>🦈 图标系统</b></a> ·
   <a href="#architecture"><b>🏗️ 架构</b></a> ·
-  <a href="https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0"><b>📦 Releases</b></a>
+  <a href="https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1"><b>📦 Releases</b></a>
 </p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT 开源协议"></a>
-  <a href="https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/release-v0.1.0-3E638B.svg" alt="发布版本 v0.1.0"></a>
+  <a href="https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1"><img src="https://img.shields.io/badge/release-v0.1.1-3E638B.svg" alt="发布版本 v0.1.1"></a>
   <img src="https://img.shields.io/badge/platforms-Obsidian%20%7C%20Typora%202.0%20%7C%20Typora%201.x-2B7A72.svg" alt="支持 Obsidian、Typora 2.0 与 Typora 1.x">
   <img src="https://img.shields.io/badge/dots-Standard%20%7C%20Pure%20Zero--Dots-534E96.svg" alt="提供标准点阵版与零点阵纯净版">
 </p>
@@ -75,7 +75,7 @@
 
 🌊 开箱内置能力还包括：**ANKS V2.2** 目录树语义图标（`Core/*`、`Topics/*/raw|sources|knowledge|outputs`、`Sidecar`、`Clippings`、`Now`、`.base`、`.canvas`、`.pdf`）、**177** 个 Obsidian 核心与社区插件 UI 图标映射（含非 `lucide-` 原生类名、Crisp Launchpad/Tempo/Pulse/Now 与 BRAT）、`prefers-reduced-motion` 无障碍减弱动画支持，以及实时热重载预览工作台。
 
-> **✅ 当前状态：** [`v0.1.0`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0) 已正式发布并附带预构建产物（`23` 项构建产物全部通过校验、兼容 BRAT 的根目录 [`theme.css`](theme.css) + [`manifest.json`](manifest.json)）。Typora 2.0 主题文件已通过官方 [`schemas/typora-theme-1.json`](schemas/typora-theme-1.json) 规范校验，所有发行压缩包均同时包含标准版与零点阵纯净版（`-nodots`）。
+> **✅ 当前状态：** [`v0.1.1`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1) 已正式发布并附带预构建产物（`23` 项构建产物全部通过校验、兼容 BRAT 的根目录 [`theme.css`](theme.css) + [`manifest.json`](manifest.json)）。Typora 2.0 主题文件已通过官方 [`schemas/typora-theme-1.json`](schemas/typora-theme-1.json) 规范校验，所有发行压缩包均同时包含标准版与零点阵纯净版（`-nodots`）。
 
 <a id="install"></a>
 ## 🚀 安装
@@ -83,7 +83,7 @@
 你可以直接把下面这段提示词交给你的 AI 编程助手自动完成下载、校验与安装：
 
 ```text
-Clone or download https://github.com/alexxhchen-nu/pelagic-glass (v0.1.0),
+Clone or download https://github.com/alexxhchen-nu/pelagic-glass (v0.1.1),
 verify with scripts/verify.mjs, and install Pelagic Glass into Typora themes
 and/or my Obsidian vault using scripts/install-local.mjs.
 ```
@@ -93,7 +93,7 @@ and/or my Obsidian vault using scripts/install-local.mjs.
 ### 🟣 Obsidian（BRAT 或 Release 压缩包）
 
 1. **⚡ 通过 BRAT 安装（推荐，便于跟进更新）**：打开 **设置 -> 第三方插件 -> BRAT -> Add Beta Theme**，填入 `alexxhchen-nu/pelagic-glass`。
-2. **🎨 手动安装主题（标准版或零点阵纯净版）**：从 [`v0.1.0`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0) 下载 `pelagic-glass-obsidian-theme.zip`（或纯净版 `pelagic-glass-obsidian-theme-nodots.zip`），解压至 `<你的库>/.obsidian/themes/Pelagic Glass/`（或 `Pelagic Glass Pure/`），然后在 **外观 -> 主题** 中启用。
+2. **🎨 手动安装主题（标准版或零点阵纯净版）**：从 [`v0.1.1`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1) 下载 `pelagic-glass-obsidian-theme.zip`（或纯净版 `pelagic-glass-obsidian-theme-nodots.zip`），解压至 `<你的库>/.obsidian/themes/Pelagic Glass/`（或 `Pelagic Glass Pure/`），然后在 **外观 -> 主题** 中启用。
 3. **🦈 伴侣动效插件（可选）**：下载 `pelagic-glass-obsidian-plugin.zip`，解压至 `<你的库>/.obsidian/plugins/pelagic-glass-icons/` 并开启 **Pelagic Glass Icons**，即可解锁分层悬停微动效、随主题配色自动同步的 **Dots Engine** 写作脉搏以及 `` ```dots `` 状态块渲染。
 
 ### 📝 Typora 1.x 与 Typora 2.0
@@ -202,7 +202,7 @@ progress: 100%
 | **🎨 Tokens 规范** | [`tokens/palette.json`](tokens/palette.json) · [`tokens/icons.json`](tokens/icons.json) · [`schemas/typora-theme-1.json`](schemas/typora-theme-1.json) |
 | **🛠️ 构建脚本** | [`scripts/build-themes.mjs`](scripts/build-themes.mjs) · [`scripts/build-plugin.mjs`](scripts/build-plugin.mjs) · [`scripts/verify.mjs`](scripts/verify.mjs) · [`scripts/install-local.mjs`](scripts/install-local.mjs) |
 | **🟣 Obsidian 源码** | [`theme.css`](theme.css) · [`manifest.json`](manifest.json) · [`packages/obsidian-kubai-icons/`](packages/obsidian-kubai-icons/src/main.ts) |
-| **📦 版本与反馈** | [`v0.1.0` 发布资源](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0) · [Issue Tracker](https://github.com/alexxhchen-nu/pelagic-glass/issues) |
+| **📦 版本与反馈** | [`v0.1.1` 发布资源](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1) · [Issue Tracker](https://github.com/alexxhchen-nu/pelagic-glass/issues) |
 | **🙏 致谢** | [Kubai Icons](https://github.com/kubai087/kubai-icons) by [@kubai087](https://github.com/kubai087) (MIT) · [Dots Engine](https://dotsengine.dev/) by Dobroslav Radosavljevič |
 
 ## 📄 开源许可
