@@ -99,6 +99,13 @@
   --font-text-theme: "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", "Lucida Console", sans-serif;
   --font-interface-theme: "DejaVu Sans", "Microsoft YaHei UI", "阿里巴巴普惠体 2.0", "PingFang SC", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-monospace-theme: "Lucida Console", "JetBrains Mono", "iA Writer Mono V Regular", "iA Writer Mono", "Cascadia Code", Consolas, "SFMono-Regular", Menlo, "Noto Sans SC", monospace;
+  --inline-title-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h1-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h2-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h3-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h4-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h5-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h6-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
   --font-text-size: 16px;
   --line-height-normal: 1.75;
   --file-line-width: 760px;
@@ -285,6 +292,13 @@
   --font-text-theme: "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", "Lucida Console", sans-serif;
   --font-interface-theme: "DejaVu Sans", "Microsoft YaHei UI", "阿里巴巴普惠体 2.0", "PingFang SC", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-monospace-theme: "Lucida Console", "JetBrains Mono", "iA Writer Mono V Regular", "iA Writer Mono", "Cascadia Code", Consolas, "SFMono-Regular", Menlo, "Noto Sans SC", monospace;
+  --inline-title-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h1-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h2-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h3-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h4-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h5-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
+  --h6-font: "Cal Sans", "DejaVu Sans", "ABC Areal Superfamily Variable", "阿里巴巴普惠体 2.0", "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", sans-serif;
   --font-text-size: 16px;
   --line-height-normal: 1.75;
   --file-line-width: 760px;

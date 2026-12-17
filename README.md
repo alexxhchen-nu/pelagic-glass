@@ -120,6 +120,7 @@ Pelagic Glass ships with tuned bilingual CJK/Latin defaults in [`tokens/palette.
 | Role | Built-in Theme Stack (`tokens/palette.json`) | Notes |
 | --- | --- | --- |
 | 🧭 **UI / Interface** | `DejaVu Sans`, `Microsoft YaHei UI`, `阿里巴巴普惠体 2.0`, `PingFang SC`, `Noto Sans SC` | Clean editorial UI chrome across Windows, macOS, and Linux |
+| 🏷️ **Headings (`H1–H6`)** | `Cal Sans`, `DejaVu Sans`, `ABC Areal Superfamily Variable`, `阿里巴巴普惠体 2.0`, `Microsoft YaHei UI`, `PingFang SC`, `Noto Sans SC` | Geometric display headings (`Cal Sans`) pairing seamlessly with Combo B CJK fallback |
 | 📖 **Reading & Text** | `DejaVu Sans`, `ABC Areal Superfamily Variable`, `阿里巴巴普惠体 2.0`, `Microsoft YaHei UI`, `PingFang SC`, `Noto Sans SC`, `Lucida Console` | Crisp technical legibility with warm bilingual CJK weights |
 | 💻 **Monospace & Code** | `Lucida Console`, `JetBrains Mono`, `iA Writer Mono V Regular`, `iA Writer Mono`, `Cascadia Code`, `Consolas`, `Noto Sans SC` | Sharp terminal monospace first, ligatures and writer mono fallback second |
 
@@ -129,12 +130,13 @@ Pelagic Glass ships with tuned bilingual CJK/Latin defaults in [`tokens/palette.
   - **Interface Font**: `DejaVu Sans, Microsoft YaHei UI, 阿里巴巴普惠体 2.0`
   - **Text Font**: `DejaVu Sans, ABC Areal Superfamily Variable, Lucida Console`
   - **Monospace Font**: `Lucida Console, JetBrains Mono, iA Writer Mono V Regular`
+  - **Headings (`H1–H6`)**: Handled automatically by the theme (`Cal Sans` first -> Combo B fallback if not installed)
   - **Base Font Size**: `16px`
 - **🧊 Preset A · Bilingual Modern Glass (Alternative)**
   - **Interface & Text Font**: `Inter, HarmonyOS Sans SC, MiSans, Noto Sans SC, Segoe UI, Microsoft YaHei UI`
   - **Monospace Font**: `iA Writer Mono V Regular, Paper Mono, Departure Mono, Consolas`
 
-> **💡 Font Tips:** Every preset degrades gracefully to built-in OS fonts (`PingFang SC` on macOS, `Segoe UI` + `Microsoft YaHei UI` on Windows) with zero extra installs. For full optical polish, pair with free open-source families: `Inter`, `HarmonyOS Sans SC`, `MiSans`, `Noto Sans SC`, `iA Writer Mono`, `JetBrains Mono`, `Departure Mono`, and `Alibaba PuHuiTi 2.0`.
+> **💡 Font Tips:** Every preset degrades gracefully to built-in OS fonts (`PingFang SC` on macOS, `Segoe UI` + `Microsoft YaHei UI` on Windows) with zero extra installs. For full optical polish, pair with free open-source families: `Cal Sans`, `Inter`, `HarmonyOS Sans SC`, `MiSans`, `Noto Sans SC`, `iA Writer Mono`, `JetBrains Mono`, `Departure Mono`, and `Alibaba PuHuiTi 2.0`.
 
 <a id="variants"></a>
 ## 🫧 Variants & platform support

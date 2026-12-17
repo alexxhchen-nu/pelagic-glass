@@ -199,6 +199,7 @@ export function buildPreviewHtml({ palette, iconsConfig, calloutCraftMap, motion
       --dot-grid: rgba(62, 99, 139, var(--dot-alpha));
 
       --font-reading: ${typo.readingFont};
+      --font-heading: ${typo.headingFont};
       --font-mono: ${typo.monoFont};
     }
 
@@ -736,6 +737,13 @@ export function buildPreviewHtml({ palette, iconsConfig, calloutCraftMap, motion
     .check-item.is-checked span {
       text-decoration: line-through;
       color: var(--muted);
+    }
+
+    .doc h1,
+    .doc h2,
+    .doc h3 {
+      font-family: var(--font-heading);
+      letter-spacing: -0.015em;
     }
 
     .doc h1 {

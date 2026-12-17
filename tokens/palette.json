@@ -7,7 +7,7 @@
   "typography": {
     "interfaceFont": "\"DejaVu Sans\", \"Microsoft YaHei UI\", \"阿里巴巴普惠体 2.0\", \"PingFang SC\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, sans-serif",
     "readingFont": "\"DejaVu Sans\", \"ABC Areal Superfamily Variable\", \"阿里巴巴普惠体 2.0\", \"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans SC\", \"Lucida Console\", sans-serif",
-    "headingFont": "\"DejaVu Sans\", \"ABC Areal Superfamily Variable\", \"阿里巴巴普惠体 2.0\", \"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans SC\", sans-serif",
+    "headingFont": "\"Cal Sans\", \"DejaVu Sans\", \"ABC Areal Superfamily Variable\", \"阿里巴巴普惠体 2.0\", \"Microsoft YaHei UI\", \"PingFang SC\", \"Noto Sans SC\", sans-serif",
     "monoFont": "\"Lucida Console\", \"JetBrains Mono\", \"iA Writer Mono V Regular\", \"iA Writer Mono\", \"Cascadia Code\", Consolas, \"SFMono-Regular\", Menlo, \"Noto Sans SC\", monospace",
     "fontSize": "16px",
     "lineHeight": 1.75,

@@ -173,6 +173,13 @@ ${calloutVars}
   --font-text-theme: ${typo.readingFont};
   --font-interface-theme: ${typo.interfaceFont || typo.readingFont};
   --font-monospace-theme: ${typo.monoFont};
+  --inline-title-font: ${typo.headingFont};
+  --h1-font: ${typo.headingFont};
+  --h2-font: ${typo.headingFont};
+  --h3-font: ${typo.headingFont};
+  --h4-font: ${typo.headingFont};
+  --h5-font: ${typo.headingFont};
+  --h6-font: ${typo.headingFont};
   --font-text-size: ${typo.fontSize};
   --line-height-normal: ${typo.lineHeight};
   --file-line-width: ${typo.contentWidth};
