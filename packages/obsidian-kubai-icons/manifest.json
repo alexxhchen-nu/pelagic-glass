@@ -1,0 +1,10 @@
+{
+  "id": "pelagic-glass-icons",
+  "name": "Pelagic Glass Icons",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Multi-species shark icon system (12 Kubai-grammar poses x 6 colorways) with layered hover motion, Dots Engine writing pulse, ```dots``` blocks, and agy-ANKS semantics.",
+  "author": "Xiaohan Chen (@_axchen_)",
+  "authorUrl": "https://github.com/alexxhchen-nu/pelagic-glass",
+  "isDesktopOnly": false
+}

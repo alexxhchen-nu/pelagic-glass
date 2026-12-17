@@ -1,0 +1,27 @@
+{
+  "name": "pelagic-glass",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pelagic Glass — Multi-species shark & liquid frosted glass themes for Typora 2.0, Typora 1.x, and Obsidian, powered by Kubai Icons grammar and Dots Engine.",
+  "repository": "https://github.com/alexxhchen-nu/pelagic-glass",
+  "homepage": "https://github.com/alexxhchen-nu/pelagic-glass",
+  "license": "MIT",
+  "scripts": {
+    "build:themes": "node scripts/build-themes.mjs",
+    "build:plugin": "node scripts/build-plugin.mjs",
+    "build": "node scripts/build-themes.mjs && node scripts/build-plugin.mjs",
+    "preview": "node scripts/preview-server.mjs",
+    "verify": "node scripts/verify.mjs",
+    "install:typora": "node scripts/install-local.mjs --apply"
+  },
+  "dependencies": {
+    "kubai-icons": "latest",
+    "kubai-icons-static": "latest"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "obsidian": "latest",
+    "typescript": "^5.7.0"
+  }
+}
