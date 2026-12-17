@@ -77,6 +77,38 @@
 
 > **✅ 当前状态：** [`v0.1.1`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1) 已正式发布并附带预构建产物（`23` 项构建产物全部通过校验、兼容 BRAT 的根目录 [`theme.css`](theme.css) + [`manifest.json`](manifest.json)）。Typora 2.0 主题文件已通过官方 [`schemas/typora-theme-1.json`](schemas/typora-theme-1.json) 规范校验，所有发行压缩包均同时包含标准版与零点阵纯净版（`-nodots`）。
 
+<a id="screenshots"></a>
+## 📸 实机运行截图
+
+以下均为 **Obsidian**（开启 `pelagic-glass-icons` 伴侣插件）与 **Typora** 加载内置 `Cal Sans` 标题 + **组合 B** 双语字体栈的真实窗口截图：
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/obsidian-light.png" width="100%" alt="Obsidian 浅色标准版 Pelagic Glass 实机截图，展示磨砂海岩画布、ANKS 鲨鱼目录树图标、渐隐点阵竖条 Callout、Cal Sans 标题与主题同色 Dots Engine 脉搏"><br>
+      <b>🟣 Obsidian · 浅色标准版（<code>Pelagic Glass</code>）</b><br>
+      ANKS 鲨鱼目录树 + 齐平渐隐点阵竖条 + 右下角主题同色 <code>Idle</code> 写作脉搏。
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/obsidian-dark-pure.png" width="100%" alt="Obsidian 深色零点阵纯净版 Pelagic Glass Pure 实机截图，展示 #111824 零点阵磨砂卡片、高光棱线、Cal Sans 双语标题与多色鲨鱼图标"><br>
+      <b>🧊 Obsidian · 深色零点阵纯净版（<code>Pelagic Glass Pure</code>）</b><br>
+      纯净 <code>#111824</code> 零点阵磨砂卡片，搭配定向色阶微光与 1px 高光棱线。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/typora-light.png" width="100%" alt="Typora 浅色标准版 pelagic-glass 实机截图，展示点阵侧边栏文件树鲨鱼图标、Cal Sans 混排标题与磨砂 Callout 卡片"><br>
+      <b>📝 Typora · 浅色标准版（<code>pelagic-glass</code>）</b><br>
+      细腻点阵侧边栏 + 鲨鱼文件树图标 + <code>Cal Sans</code> 几何中英混排标题。
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/typora-dark.png" width="100%" alt="Typora 深色标准版 pelagic-glass-dark 实机截图，展示深海海岩底板、渐隐点阵 Callout 与行内代码胶囊"><br>
+      <b>🌊 Typora · 深色标准版（<code>pelagic-glass-dark</code>）</b><br>
+      深海海岩磨砂阅读纸面，清晰对比行内代码胶囊与 Callout 渐隐点阵竖条。
+    </td>
+  </tr>
+</table>
+
 <a id="install"></a>
 ## 🚀 安装
 

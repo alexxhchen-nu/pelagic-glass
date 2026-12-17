@@ -77,6 +77,38 @@
 
 > **✅ Status:** [`v0.1.1`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.1) is published with pre-built assets (`23` verified build outputs, companion Obsidian plugin, BRAT-compatible root [`theme.css`](theme.css) + [`manifest.json`](manifest.json)). Typora 2.0 files validate cleanly against the official [`schemas/typora-theme-1.json`](schemas/typora-theme-1.json) spec; both Standard and Pure Glass (`-nodots`) builds are included in every release archive.
 
+<a id="screenshots"></a>
+## 📸 Real app screenshots
+
+Real desktop captures of Pelagic Glass loaded inside **Obsidian** (with `pelagic-glass-icons` companion plugin) and **Typora**, using the built-in `Cal Sans` + **Combo B** bilingual font stack:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/obsidian-light.png" width="100%" alt="Real Obsidian Light Standard screenshot showing Pelagic Glass frosted ocean-slate canvas, ANKS shark folder icons, aligned fade dot-rail callouts, Cal Sans headings, and blue Dots Engine Idle pulse"><br>
+      <b>🟣 Obsidian · Light Standard (<code>Pelagic Glass</code>)</b><br>
+      ANKS shark explorer + aligned fade dot rails + theme-synced <code>Idle</code> pulse.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/obsidian-dark-pure.png" width="100%" alt="Real Obsidian Dark Pure Glass screenshot showing Pelagic Glass Pure zero-dots #111824 frosted cards, directional specular rims, Cal Sans bilingual headings, and multi-species shark icons"><br>
+      <b>🧊 Obsidian · Dark Pure Glass (<code>Pelagic Glass Pure</code>)</b><br>
+      Clean <code>#111824</code> zero-dots frosted cards with directional tint &amp; specular rims.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/typora-light.png" width="100%" alt="Real Typora Light Standard screenshot showing Pelagic Glass dot-grid sidebar, shark file tree icons, Cal Sans bilingual headings, and frosted callouts"><br>
+      <b>📝 Typora · Light Standard (<code>pelagic-glass</code>)</b><br>
+      Dot-grid sidebar &amp; shark tree icons paired with bilingual <code>Cal Sans</code> headings.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/screenshots/typora-dark.png" width="100%" alt="Real Typora Dark Standard screenshot showing Pelagic Glass dark ocean-slate sheet, fade dot-rail callouts, and multi-color sidebar shark icons"><br>
+      <b>🌊 Typora · Dark Standard (<code>pelagic-glass-dark</code>)</b><br>
+      Deep ocean-slate frosted sheet with crisp inline code badges &amp; callout dot rails.
+    </td>
+  </tr>
+</table>
+
 <a id="install"></a>
 ## 🚀 Install
 
