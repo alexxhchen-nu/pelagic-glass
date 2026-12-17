@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -1 31 29" width="16" height="16" fill="none" overflow="visible" class="kubai-icon shark-icon shark-breach" data-shark-pose="shark-breach" role="img"><defs><linearGradient id="lo-mi-indigo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8D8ABA"/><stop offset="1" stop-color="#6B67A5"/></linearGradient><linearGradient id="up-mi-indigo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BEBCD7"/><stop offset="1" stop-color="#9491BE"/></linearGradient></defs><title>Pelagic Shark Species</title><desc>Pelagic Shark Species icon in Kubai Shark grammar.</desc>
+        <g data-shark-layer="wave">
+          <path d="M5 22.4Q15.5 19.2 26 22.4" stroke="url(#up-mi-indigo)" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M5 22.4Q15.5 19.2 26 22.4" stroke="#42407B" stroke-width="1.1" stroke-linecap="round"/>
+        </g>
+        <g data-shark-layer="fin">
+          <path d="M8.8 18.8C10.8 11.2 16.4 5.4 24.4 4.2C22.4 10.6 19.4 15.4 14.4 19.6L15.4 22.6L11.4 20.6L8.2 22.8Z" fill="url(#lo-mi-indigo)" stroke="#42407B" stroke-width="1.2" stroke-linejoin="round"/>
+          <path d="M13.2 8.2L14.8 4.4L17.4 7.4" fill="url(#up-mi-indigo)" stroke="#42407B" stroke-width="1.05" stroke-linejoin="round"/>
+          <circle cx="20.6" cy="7.4" r="1.1" fill="#FFFFFF"/>
+          <path d="M16.4 11.4L17.6 12.6M14.8 12.8L16 14" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round"/>
+        </g></svg>

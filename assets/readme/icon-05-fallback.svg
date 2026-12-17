@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -1 31 29" width="16" height="16" fill="none" overflow="visible" class="kubai-icon shark-icon shark-circle" data-shark-pose="shark-circle" role="img"><defs><linearGradient id="lo-mi-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C49F6E"/><stop offset="1" stop-color="#B28243"/></linearGradient><linearGradient id="up-mi-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDC8AC"/><stop offset="1" stop-color="#C8A577"/></linearGradient></defs><title>Zero-Conflict Fallback</title><desc>Zero-Conflict Fallback icon in Kubai Shark grammar.</desc>
+        <g data-shark-layer="front">
+          <circle cx="15.5" cy="13.5" r="10.2" fill="url(#up-mi-amber)" stroke="#815924" stroke-width="1.2"/>
+          <circle cx="15.5" cy="13.5" r="8.8" stroke="rgba(255,255,255,0.62)" stroke-width="1"/>
+        </g>
+        <g data-shark-layer="fin">
+          <path d="M9.8 15.8C11.6 10.4 15.4 7.6 19.8 7.5C18.2 10.8 18.4 13.4 20.2 15.8Z" fill="url(#lo-mi-amber)" stroke="#815924" stroke-width="1.05"/>
+          <path d="M12.2 17.8L14.5 19.8L19.4 14.8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </g></svg>

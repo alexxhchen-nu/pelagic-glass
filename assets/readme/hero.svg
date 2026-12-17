@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="416" viewBox="0 0 1200 416" role="img" aria-labelledby="t d" fill="none">
+  <title id="t">Pelagic Glass Light and Dark Liquid Glass Showcase</title>
+  <desc id="d">Side-by-side comparison of Light Standard with fade dot-rails and Dark Pure Glass zero-dots callouts plus all 6 pelagic shark species.</desc>
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="0" y="0" width="1200" height="416" rx="22"/>
+    </clipPath>
+    <clipPath id="hero-left">
+      <rect x="0" y="0" width="600" height="332"/>
+    </clipPath>
+    <clipPath id="hero-right">
+      <rect x="600" y="0" width="600" height="332"/>
+    </clipPath>
+    <linearGradient id="h-lbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDF3FA"/>
+      <stop offset="1" stop-color="#D4E2F2"/>
+    </linearGradient>
+    <linearGradient id="h-dbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111824"/>
+      <stop offset="1" stop-color="#182438"/>
+    </linearGradient>
+    <pattern id="h-ldotgrid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.15" fill="#3E638B" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Left Half: Light Standard + Dot Rails -->
+    <g clip-path="url(#hero-left)">
+      <rect x="0" y="0" width="600" height="332" fill="url(#h-lbg)"/>
+      <rect x="0" y="0" width="600" height="332" fill="url(#h-ldotgrid)"/>
+      <g transform="translate(290 175) rotate(-24) scale(1.15)" opacity="0.14">
+    <defs>
+      <pattern id="hdl" width="12" height="12" patternUnits="userSpaceOnUse">
+        <circle cx="6" cy="6" r="3.4" fill="#3E638B"/>
+      </pattern>
+    </defs>
+    <g fill="url(#hdl)">
+      <path d="M135 0 C104 -32 45 -40 -14 -24 C-60 -14 -92 -8 -116 0 C-92 8 -60 14 -14 24 C45 40 104 32 135 0 Z"/>
+      <path d="M32 -14 Q6 -74 -44 -92 Q-26 -42 -14 -18 Z"/>
+      <path d="M32 14 Q6 74 -44 92 Q-26 42 -14 18 Z"/>
+      <path d="M-108 0 Q-146 -42 -176 -60 Q-148 -18 -136 0 Q-148 18 -172 54 Q-142 36 -108 0 Z"/>
+    </g>
+  </g>
+
+      <text x="38" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#3E638B">LIGHT #E6EDF6 · STANDARD + DOTS</text>
+
+      <!-- Card 1: NOTE -->
+      <rect x="36" y="60" width="528" height="78" rx="14" fill="#FFFFFF" fill-opacity="0.82" stroke="#FFFFFF" stroke-width="1.4"/>
+      <circle cx="54" cy="79" r="2.2" fill="#3E638B" fill-opacity="0.95"/><circle cx="54" cy="89" r="2.2" fill="#3E638B" fill-opacity="0.77"/><circle cx="54" cy="99" r="2.2" fill="#3E638B" fill-opacity="0.59"/><circle cx="54" cy="109" r="2.2" fill="#3E638B" fill-opacity="0.41"/><circle cx="54" cy="119" r="2.2" fill="#3E638B" fill-opacity="0.23"/>
+      <g transform="translate(74 74) scale(0.7742)"><defs><linearGradient id="lo-hl1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8098B2"/><stop offset="1" stop-color="#59799B"/></linearGradient><linearGradient id="up-hl1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B6C4D3"/><stop offset="1" stop-color="#879EB7"/></linearGradient></defs>
+        <g>
+          <path data-shark-layer="back" d="M7 4.2Q7 2.4 8.8 2.4H18.4L24 8V22.6Q24 24.4 22.2 24.4H8.8Q7 24.4 7 22.6Z" fill="url(#up-hl1)" stroke="#325072" stroke-width="1.15"/>
+          <path d="M18.4 2.4V6.4Q18.4 8 20 8H24Z" fill="url(#lo-hl1)" stroke="#325072" stroke-width="1.1"/>
+        </g>
+        <g data-shark-layer="fin">
+          <path d="M10.4 17.8C11.8 12.6 15.2 10.2 18.2 9.8C16.8 12.8 17 15.4 18.6 17.8Z" fill="url(#lo-hl1)" stroke="#325072" stroke-width="1"/>
+          <path d="M9.6 19.6Q15.5 18 21.2 19.6" stroke="#3E638B" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+        <path d="M10.2 12.2H13.5" stroke="#325072" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round"/></g>
+      <text x="108" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="20" font-weight="700" fill="#3E638B">NOTE · Blue Shark</text>
+      <text x="74" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" fill="#536278">Diagonal shark watermark refracted under frosted glass.</text>
+
+      <!-- Card 2: TIP -->
+      <rect x="36" y="150" width="528" height="78" rx="14" fill="#FFFFFF" fill-opacity="0.82" stroke="#FFFFFF" stroke-width="1.4"/>
+      <circle cx="54" cy="169" r="2.2" fill="#2B7A72" fill-opacity="0.95"/><circle cx="54" cy="179" r="2.2" fill="#2B7A72" fill-opacity="0.77"/><circle cx="54" cy="189" r="2.2" fill="#2B7A72" fill-opacity="0.59"/><circle cx="54" cy="199" r="2.2" fill="#2B7A72" fill-opacity="0.41"/><circle cx="54" cy="209" r="2.2" fill="#2B7A72" fill-opacity="0.23"/>
+      <g transform="translate(74 164) scale(0.7742)"><defs><linearGradient id="lo-hl2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#73A7A2"/><stop offset="1" stop-color="#498D86"/></linearGradient><linearGradient id="up-hl2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AECCC9"/><stop offset="1" stop-color="#7CADA8"/></linearGradient></defs>
+        <g data-shark-layer="fin">
+          <path d="M8.5 19.4C10.2 10.2 15.8 4.4 21.6 3.5C19.2 9.6 19.6 14.6 22.5 19.4Z" fill="url(#lo-hl2)" stroke="#23625F" stroke-width="1.2"/>
+          <path d="M11.6 16.2C13 11 16 7.4 19 6.1" stroke="rgba(255,255,255,0.68)" stroke-width="1.2" stroke-linecap="round"/>
+        </g>
+        <g data-shark-layer="wave">
+          <path d="M4.2 20.4Q10.5 17.6 15.8 20.4T26.8 20.4" stroke="url(#up-hl2)" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M4.2 20.4Q10.5 17.6 15.8 20.4T26.8 20.4" stroke="#23625F" stroke-width="1.15" stroke-linecap="round"/>
+          <path d="M7.2 23.8Q15.5 22.1 23.8 23.8" stroke="#2B7A72" stroke-opacity="0.65" stroke-width="1.4" stroke-linecap="round"/>
+        </g></g>
+      <text x="108" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="20" font-weight="700" fill="#2B7A72">TIP · Reef Jade</text>
+      <text x="74" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" fill="#536278">28 official Obsidian callouts with fade-cascade dot rails.</text>
+
+      <!-- Card 3: WARNING -->
+      <rect x="36" y="240" width="528" height="76" rx="14" fill="#FFFFFF" fill-opacity="0.82" stroke="#FFFFFF" stroke-width="1.4"/>
+      <circle cx="54" cy="259" r="2.2" fill="#A66E24" fill-opacity="0.95"/><circle cx="54" cy="269" r="2.2" fill="#A66E24" fill-opacity="0.77"/><circle cx="54" cy="279" r="2.2" fill="#A66E24" fill-opacity="0.59"/><circle cx="54" cy="289" r="2.2" fill="#A66E24" fill-opacity="0.41"/><circle cx="54" cy="299" r="2.2" fill="#A66E24" fill-opacity="0.23"/>
+      <g transform="translate(74 254) scale(0.7742)"><defs><linearGradient id="lo-hl3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C49F6E"/><stop offset="1" stop-color="#B28243"/></linearGradient><linearGradient id="up-hl3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDC8AC"/><stop offset="1" stop-color="#C8A577"/></linearGradient></defs>
+        <g data-shark-layer="front">
+          <path d="M5.5 14.2C6.4 7.6 10.8 4.4 15.5 4.4C20.2 4.4 24.6 7.6 25.5 14.2C25.9 17.8 24.2 21.8 21.6 23.6H9.4C6.8 21.8 5.1 17.8 5.5 14.2Z" fill="url(#lo-hl3)" stroke="#815924" stroke-width="1.2"/>
+          <path d="M8.6 14.6L10.4 18.2L12.4 14.6L14.4 18.2L16.6 14.6L18.6 18.2L20.6 14.6L22.4 18.2" fill="#FFFFFF" stroke="#815924" stroke-width="0.9" stroke-linejoin="round"/>
+        </g>
+        <g data-shark-layer="fin">
+          <circle cx="11.2" cy="10.4" r="1.35" fill="#FFFFFF"/>
+          <circle cx="19.8" cy="10.4" r="1.35" fill="#FFFFFF"/>
+          <path d="M15.5 6.8V11.2" stroke="rgba(255,255,255,0.72)" stroke-width="1.4" stroke-linecap="round"/>
+        </g></g>
+      <text x="108" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="20" font-weight="700" fill="#A66E24">WARNING · Leopard Amber</text>
+      <text x="74" y="301" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" fill="#536278">Optical glass sheen + ANKS V2.2 folder icon taxonomy.</text>
+    </g>
+
+    <!-- Right Half: Dark Pure Glass Zero-Dots -->
+    <g clip-path="url(#hero-right)">
+      <rect x="600" y="0" width="600" height="332" fill="url(#h-dbg)"/>
+      <g transform="translate(920 170) rotate(-24) scale(1.15)" opacity="0.14">
+    <defs>
+      <pattern id="hdd" width="12" height="12" patternUnits="userSpaceOnUse">
+        <circle cx="6" cy="6" r="3.4" fill="#7FA8D6"/>
+      </pattern>
+    </defs>
+    <g fill="url(#hdd)">
+      <path d="M135 0 C104 -32 45 -40 -14 -24 C-60 -14 -92 -8 -116 0 C-92 8 -60 14 -14 24 C45 40 104 32 135 0 Z"/>
+      <path d="M32 -14 Q6 -74 -44 -92 Q-26 -42 -14 -18 Z"/>
+      <path d="M32 14 Q6 74 -44 92 Q-26 42 -14 18 Z"/>
+      <path d="M-108 0 Q-146 -42 -176 -60 Q-148 -18 -136 0 Q-148 18 -172 54 Q-142 36 -108 0 Z"/>
+    </g>
+  </g>
+
+      <text x="638" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600" fill="#7FA8D6">DARK #111824 · PURE GLASS (ZERO-DOTS)</text>
+
+      <!-- Card 1: IMPORTANT -->
+      <rect x="636" y="60" width="528" height="92" rx="14" fill="#1C283C" fill-opacity="0.90" stroke="#394E6E" stroke-width="1.2"/>
+      <g transform="translate(660 76) scale(0.8387)"><defs><linearGradient id="lo-hd1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFBBEB"/><stop offset="1" stop-color="#ACA6E4"/></linearGradient><linearGradient id="up-hd1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DAD8F3"/><stop offset="1" stop-color="#C3BFEC"/></linearGradient></defs>
+        <g data-shark-layer="wave">
+          <path d="M5 22.4Q15.5 19.2 26 22.4" stroke="url(#up-hd1)" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M5 22.4Q15.5 19.2 26 22.4" stroke="#7B79B3" stroke-width="1.1" stroke-linecap="round"/>
+        </g>
+        <g data-shark-layer="fin">
+          <path d="M8.8 18.8C10.8 11.2 16.4 5.4 24.4 4.2C22.4 10.6 19.4 15.4 14.4 19.6L15.4 22.6L11.4 20.6L8.2 22.8Z" fill="url(#lo-hd1)" stroke="#7B79B3" stroke-width="1.2" stroke-linejoin="round"/>
+          <path d="M13.2 8.2L14.8 4.4L17.4 7.4" fill="url(#up-hd1)" stroke="#7B79B3" stroke-width="1.05" stroke-linejoin="round"/>
+          <circle cx="20.6" cy="7.4" r="1.1" fill="#FFFFFF"/>
+          <path d="M16.4 11.4L17.6 12.6M14.8 12.8L16 14" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round"/>
+        </g></g>
+      <text x="696" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="20" font-weight="700" fill="#9E98E0">IMPORTANT · Whale Indigo</text>
+      <text x="660" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" fill="#9BAAC0">Pure Glass edition: directional tint, zero dot texture.</text>
+
+      <!-- Card 2: DANGER -->
+      <rect x="636" y="166" width="528" height="92" rx="14" fill="#1F283A" fill-opacity="0.90" stroke="#533D4D" stroke-width="1.2"/>
+      <g transform="translate(660 182) scale(0.8387)"><defs><linearGradient id="lo-hd2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EBA9AF"/><stop offset="1" stop-color="#E48F97"/></linearGradient><linearGradient id="up-hd2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3CED1"/><stop offset="1" stop-color="#ECAEB4"/></linearGradient></defs>
+        <g data-shark-layer="front">
+          <path d="M5.5 14.2C6.4 7.6 10.8 4.4 15.5 4.4C20.2 4.4 24.6 7.6 25.5 14.2C25.9 17.8 24.2 21.8 21.6 23.6H9.4C6.8 21.8 5.1 17.8 5.5 14.2Z" fill="url(#lo-hd2)" stroke="#AD646E" stroke-width="1.2"/>
+          <path d="M8.6 14.6L10.4 18.2L12.4 14.6L14.4 18.2L16.6 14.6L18.6 18.2L20.6 14.6L22.4 18.2" fill="#FFFFFF" stroke="#AD646E" stroke-width="0.9" stroke-linejoin="round"/>
+        </g>
+        <g data-shark-layer="fin">
+          <circle cx="11.2" cy="10.4" r="1.35" fill="#FFFFFF"/>
+          <circle cx="19.8" cy="10.4" r="1.35" fill="#FFFFFF"/>
+          <path d="M15.5 6.8V11.2" stroke="rgba(255,255,255,0.72)" stroke-width="1.4" stroke-linecap="round"/>
+        </g></g>
+      <text x="696" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="20" font-weight="700" fill="#E07D86">DANGER · Coral Crimson</text>
+      <text x="660" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" fill="#9BAAC0">CSS fallback hands off cleanly to live hover motion.</text>
+
+      <!-- Dots Engine Status Pulse Strip -->
+      <rect x="636" y="272" width="528" height="44" rx="12" fill="#182234" stroke="#2F4260" stroke-width="1.2"/>
+      <circle cx="662" cy="294" r="3" fill="#7FA8D6" fill-opacity="0.9"/>
+      <circle cx="672" cy="294" r="2.2" fill="#7FA8D6" fill-opacity="0.55"/>
+      <circle cx="682" cy="294" r="2.8" fill="#66BEB2" fill-opacity="0.85"/>
+      <text x="700" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#E4ECF6">Dots Engine Pulse · Idle -&gt; Writing -&gt; Saved</text>
+    </g>
+
+    <!-- Vertical Center Seam -->
+    <line x1="600" y1="0" x2="600" y2="332" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5"/>
+
+    <!-- Bottom 6-Species Strip -->
+    <rect x="0" y="332" width="1200" height="84" fill="#F4F8FD"/>
+    <line x1="0" y1="332" x2="1200" y2="332" stroke="#BAC8D9" stroke-width="1.2"/>
+  <g transform="translate(52 348)">
+    <g transform="translate(0 3) scale(0.9032)"><defs><linearGradient id="lo-hsp0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8098B2"/><stop offset="1" stop-color="#59799B"/></linearGradient><linearGradient id="up-hsp0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B6C4D3"/><stop offset="1" stop-color="#879EB7"/></linearGradient></defs>
+        <g>
+          <path data-shark-layer="back" d="M7 4.2Q7 2.4 8.8 2.4H18.4L24 8V22.6Q24 24.4 22.2 24.4H8.8Q7 24.4 7 22.6Z" fill="url(#up-hsp0)" stroke="#325072" stroke-width="1.15"/>
+          <path d="M18.4 2.4V6.4Q18.4 8 20 8H24Z" fill="url(#lo-hsp0)" stroke="#325072" stroke-width="1.1"/>
+        </g>
+        <g data-shark-layer="fin">
+          <path d="M10.4 17.8C11.8 12.6 15.2 10.2 18.2 9.8C16.8 12.8 17 15.4 18.6 17.8Z" fill="url(#lo-hsp0)" stroke="#325072" stroke-width="1"/>
+          <path d="M9.6 19.6Q15.5 18 21.2 19.6" stroke="#3E638B" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+        <path d="M10.2 12.2H13.5" stroke="#325072" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round"/></g>
+    <text x="34" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" font-weight="600" fill="#3E638B">Blue Shark</text>
+  </g>
+  <g transform="translate(224 348)">
+    <g transform="translate(0 3) scale(0.9032)"><defs><linearGradient id="lo-hsp1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#73A7A2"/><stop offset="1" stop-color="#498D86"/></linearGradient><linearGradient id="up-hsp1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AECCC9"/><stop offset="1" stop-color="#7CADA8"/></linearGradient></defs>
+        <g data-shark-layer="fin">
+          <path d="M8.5 19.4C10.2 10.2 15.8 4.4 21.6 3.5C19.2 9.6 19.6 14.6 22.5 19.4Z" fill="url(#lo-hsp1)" stroke="#23625F" stroke-width="1.2"/>
+          <path d="M11.6 16.2C13 11 16 7.4 19 6.1" stroke="rgba(255,255,255,0.68)" stroke-width="1.2" stroke-linecap="round"/>
+        </g>
+        <g data-shark-layer="wave">
+          <path d="M4.2 20.4Q10.5 17.6 15.8 20.4T26.8 20.4" stroke="url(#up-hsp1)" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M4.2 20.4Q10.5 17.6 15.8 20.4T26.8 20.4" stroke="#23625F" stroke-width="1.15" stroke-linecap="round"/>
+          <path d="M7.2 23.8Q15.5 22.1 23.8 23.8" stroke="#2B7A72" stroke-opacity="0.65" stroke-width="1.4" stroke-linecap="round"/>
+        </g></g>
+    <text x="34" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" font-weight="600" fill="#2B7A72">Reef Jade</text>
+  </g>
+  <g transform="translate(388 348)">
+    <g transform="translate(0 3) scale(0.9032)"><defs><linearGradient id="lo-hsp2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C49F6E"/><stop offset="1" stop-color="#B28243"/></linearGradient><linearGradient id="up-hsp2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDC8AC"/><stop offset="1" stop-color="#C8A577"/></linearGradient></defs>
+        <g data-shark-layer="front">
+          <path d="M5.5 14.2C6.4 7.6 10.8 4.4 15.5 4.4C20.2 4.4 24.6 7.6 25.5 14.2C25.9 17.8 24.2 21.8 21.6 23.6H9.4C6.8 21.8 5.1 17.8 5.5 14.2Z" fill="url(#lo-hsp2)" stroke="#815924" stroke-width="1.2"/>
+          <path d="M8.6 14.6L10.4 18.2L12.4 14.6L14.4 18.2L16.6 14.6L18.6 18.2L20.6 14.6L22.4 18.2" fill="#FFFFFF" stroke="#815924" stroke-width="0.9" stroke-linejoin="round"/>
+        </g>
+        <g data-shark-layer="fin">
+          <circle cx="11.2" cy="10.4" r="1.35" fill="#FFFFFF"/>
+          <circle cx="19.8" cy="10.4" r="1.35" fill="#FFFFFF"/>
+          <path d="M15.5 6.8V11.2" stroke="rgba(255,255,255,0.72)" stroke-width="1.4" stroke-linecap="round"/>
+        </g></g>
+    <text x="34" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" font-weight="600" fill="#A66E24">Leopard Amber</text>
+  </g>
+  <g transform="translate(596 348)">
+    <g transform="translate(0 3) scale(0.9032)"><defs><linearGradient id="lo-hsp3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CC868D"/><stop offset="1" stop-color="#BC626A"/></linearGradient><linearGradient id="up-hsp3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E1B9BD"/><stop offset="1" stop-color="#CF8E94"/></linearGradient></defs>
+        <g data-shark-layer="back">
+          <path d="M7.4 5.2Q15.5 3.6 23.6 5.2Q23.2 8.2 21.8 9.2L15.5 24.2L9.2 9.2Q7.8 8.2 7.4 5.2Z" fill="url(#lo-hsp3)" stroke="#893C47" stroke-width="1.2" stroke-linejoin="round"/>
+        </g>
+        <g data-shark-layer="front">
+          <path d="M9.6 8.8H21.4L15.5 22.4Z" fill="url(#up-hsp3)" stroke="rgba(255,255,255,0.65)" stroke-width="1" stroke-linejoin="round"/>
+          <path d="M15.5 9.8V19.6" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="1.3" stroke-linecap="round"/>
+        </g></g>
+    <text x="34" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" font-weight="600" fill="#B14852">Coral Crimson</text>
+  </g>
+  <g transform="translate(804 348)">
+    <g transform="translate(0 3) scale(0.9032)"><defs><linearGradient id="lo-hsp4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8D8ABA"/><stop offset="1" stop-color="#6B67A5"/></linearGradient><linearGradient id="up-hsp4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BEBCD7"/><stop offset="1" stop-color="#9491BE"/></linearGradient></defs>
+        <g data-shark-layer="wave">
+          <path d="M5 22.4Q15.5 19.2 26 22.4" stroke="url(#up-hsp4)" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M5 22.4Q15.5 19.2 26 22.4" stroke="#42407B" stroke-width="1.1" stroke-linecap="round"/>
+        </g>
+        <g data-shark-layer="fin">
+          <path d="M8.8 18.8C10.8 11.2 16.4 5.4 24.4 4.2C22.4 10.6 19.4 15.4 14.4 19.6L15.4 22.6L11.4 20.6L8.2 22.8Z" fill="url(#lo-hsp4)" stroke="#42407B" stroke-width="1.2" stroke-linejoin="round"/>
+          <path d="M13.2 8.2L14.8 4.4L17.4 7.4" fill="url(#up-hsp4)" stroke="#42407B" stroke-width="1.05" stroke-linejoin="round"/>
+          <circle cx="20.6" cy="7.4" r="1.1" fill="#FFFFFF"/>
+          <path d="M16.4 11.4L17.6 12.6M14.8 12.8L16 14" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round"/>
+        </g></g>
+    <text x="34" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" font-weight="600" fill="#534E96">Whale Indigo</text>
+  </g>
+  <g transform="translate(1004 348)">
+    <g transform="translate(0 3) scale(0.9032)"><defs><linearGradient id="lo-hsp5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8F9DAD"/><stop offset="1" stop-color="#6E7F94"/></linearGradient><linearGradient id="up-hsp5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFC6D0"/><stop offset="1" stop-color="#96A3B2"/></linearGradient></defs>
+        <g data-shark-layer="fin">
+          <path d="M5.4 15.4C7.2 10.6 13.4 8.2 21.8 10.8C23.8 11.4 25.4 12.6 26.4 14.2C23.2 15.2 19.8 15.2 16.6 14.4C13.6 17.8 9.2 18.6 5.4 15.4Z" fill="url(#lo-hsp5)" stroke="#44566B" stroke-width="1.2" stroke-linejoin="round"/>
+          <path d="M12.6 9.8C13.6 6.8 15.4 5.4 16.8 5.2C16.2 7.2 16.2 8.6 17 10.2Z" fill="url(#up-hsp5)" stroke="#44566B" stroke-width="1.05"/>
+          <path d="M20.4 12.4Q21.6 13.2 22.8 12.4" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/>
+        </g>
+        <g data-shark-layer="wave">
+          <path d="M6.4 20.4Q15.5 18.2 24.6 20.4" stroke="url(#up-hsp5)" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M6.4 20.4Q15.5 18.2 24.6 20.4" stroke="#44566B" stroke-width="1" stroke-linecap="round"/>
+        </g></g>
+    <text x="34" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" font-weight="600" fill="#566A82">Mako Silver</text>
+  </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="414" rx="22" stroke="#BAC8D9" stroke-width="1.5"/>
+</svg>

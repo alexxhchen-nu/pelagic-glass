@@ -1,69 +1,191 @@
-# Pelagic Glass — 多色鲨鱼宇宙 × 液态磨砂玻璃主题套件
+<p align="center">
+  <a href="https://github.com/alexxhchen-nu/pelagic-glass"><img src="assets/readme/pelagic-mark.svg" alt="Pelagic Glass liquid frosted glass emblem with layered shark dorsal fin" width="112"></a>
+</p>
 
-> **Pelagic Glass** (`#E6EDF6` / `#111824`) is a translucent ocean-slate and liquid frosted-glass Markdown theme suite for **Obsidian**, **Typora 2.0**, and **Typora 1.x**, featuring 12 Kubai-grammar layered shark poses across 6 pelagic species, static diagonal shark-school watermarks, full ANKS semantic icon mapping, and **[Dots Engine](https://dotsengine.dev/)** micro-animations.
+<h1 align="center">Pelagic Glass</h1>
 
-由同一套设计 Token（[`tokens/palette.json`](tokens/palette.json) + [`tokens/icons.json`](tokens/icons.json)）驱动，提供 **标准版（Dots + 鲨群水印）** 与 **Pure Glass 纯净无点阵版（`*-nodots`）** 两套风格，一键输出三端产物：
+<p align="center"><strong>Liquid Frosted Glass. Multi-Species Pelagic Icons.</strong><br>液态磨砂玻璃 × 多色鲨鱼宇宙（Obsidian · Typora 2.0 · Typora 1.x）</p>
 
-1. **Obsidian 主题 + 伴侣动效插件**
-   - **主题包**：[`theme.css`](theme.css) + [`manifest.json`](manifest.json)（仓库根目录直接兼容 BRAT / Obsidian 社区安装；另有 `Pelagic Glass Pure` 无点阵纯净版）
-   - **官方 Callout 全覆盖**：13 大家族 / 28 个官方 Callout 标识及别名（`note`/`default`、`abstract`/`summary`/`tldr`、`info`、`todo`、`tip`/`hint`、`important`、`success`/`check`/`done`、`question`/`help`/`faq`、`warning`/`attention`、`caution`、`failure`/`fail`/`missing`、`danger`/`error`、`bug`、`example`、`quote`/`cite`），纯 CSS 即带物种色阶点阵竖条与可折叠迷你鲨鱼背鳍
-   - **全界面 + `agy-ANKS` 语义图标**：覆盖 Obsidian 核心 Ribbon、侧边栏、标签页、设置弹窗、属性元数据、Bases/Canvas、非 `lucide-` 原生类名（`sidebar-toggle-button-icon`、`links-coming-in`、`help` 等）、Crisp/BRAT 插件图标，以及 ANKS V2.2 目录树（`Core/*`、`Topics/*/{raw,sources,knowledge,outputs}`、`Sidecar`、`Clippings`、`Now`、`Start Here.md`）与 `.base`/`.canvas`/`.pdf` 扩展名；纯 CSS 主题零依赖兜底，启用伴侣插件 `Pelagic Glass Icons`（`pelagic-glass-icons`）后无缝升级为分层悬停微动效与 **Dots Engine** 状态栏脉搏灯 / ` ```dots ` 代码块
-2. **Typora 1.x 主题** (`dist/typora-1/pelagic-glass*.css`) — 浅色、深色、零点阵纯净版共 4 份，开箱适配 Typora 1.x，含鲨鱼目录树、复选框与 GitHub Alerts
-3. **Typora 2.0 主题** (`dist/typora-2/pelagic-glass*/`) — 对齐官方 `schemas/typora-theme-1.json` 规范，含 `window-glass` 磨砂透出与对角线静置鲨群水印
-4. **交互玻璃工作台** (`dist/preview/index.html` / `http://127.0.0.1:4173`) — 热重载预览、浅/深同屏对比、Callout 三形态切换、全量 12 姿态图标墙与 Obsidian/`agy-ANKS` 覆盖总览
+<p align="center">
+  Translucent ocean-slate plates (`#E6EDF6` / `#111824`) driven by one token source, pairing 12 layered shark poses across 6 species with optional Dots Engine pulse.<br>
+  由单一设计 Token 驱动三端产物：纯 CSS 开箱即用，搭配伴侣插件解锁分层悬停微动效与实时写作脉搏。
+</p>
 
----
+<p align="center">
+  <a href="#install"><b>Install</b></a> ·
+  <a href="#variants"><b>Variants</b></a> ·
+  <a href="#icons"><b>Icon System</b></a> ·
+  <a href="#architecture"><b>Architecture</b></a> ·
+  <a href="https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0"><b>Releases</b></a>
+</p>
 
-## 安装方式（GitHub Releases / BRAT / 本地脚本）
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
+  <a href="https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/release-v0.1.0-3E638B.svg" alt="release v0.1.0"></a>
+  <img src="https://img.shields.io/badge/platforms-Obsidian%20%7C%20Typora%202.0%20%7C%20Typora%201.x-2B7A72.svg" alt="Obsidian, Typora 2.0, and Typora 1.x">
+  <img src="https://img.shields.io/badge/dots-Standard%20%7C%20Pure%20Zero--Dots-534E96.svg" alt="Standard and Pure Zero-Dots editions">
+</p>
 
-### 1. Obsidian（支持 BRAT 与 Release 手动安装）
+<p align="center">
+  <img src="assets/readme/hero.svg" width="100%" alt="Pelagic Glass side-by-side preview showing Light #E6EDF6 with fade dot-rails and Dark #111824 Pure Glass zero-dots callouts plus all 6 pelagic shark species">
+</p>
 
-- **通过 BRAT 安装主题**：在 Obsidian 安装 `BRAT` 后，选择 `Add Beta Theme`，输入本仓库地址 `alexxhchen-nu/pelagic-glass`。
-- **手动安装主题（标准版或 Pure 无点阵版）**：从 [Releases](https://github.com/alexxhchen-nu/pelagic-glass/releases) 下载 `pelagic-glass-obsidian-theme.zip`（或 `pelagic-glass-obsidian-theme-nodots.zip`），解压到 `<你的Vault>/.obsidian/themes/Pelagic Glass/`（或 `Pelagic Glass Pure/`），再到 **Settings -> Appearance -> Themes** 启用。
-- **安装伴侣动效插件（可选，解锁分层悬停微动效与 Dots Engine）**：下载 `pelagic-glass-obsidian-plugin.zip`，解压到 `<你的Vault>/.obsidian/plugins/pelagic-glass-icons/`，开启 **Pelagic Glass Icons**。
+## Core ideas
 
-### 2. Typora 1.x & Typora 2.0
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="#variants"><img src="assets/readme/idea-01-glass.svg" alt="Three translucent frosted glass layers over ocean-slate canvas #E6EDF6 with 22px blur and 1px specular border" width="100%"></a><br>
+      <img src="assets/readme/icon-01-glass.svg" width="16" height="16" alt="Liquid frosted glass dorsal fin icon"> <b>01 · Optical Liquid Glass</b><br>
+      `22px` frosted blur + `1px` specular edges over `#E6EDF6` / `#111824` slate.<br>
+      通透磨砂玻璃层叠，底层鲨群水印自然透出。
+    </td>
+    <td width="33%" valign="top">
+      <a href="#icons"><img src="assets/readme/idea-02-sharks.svg" alt="Specimen wall showing 6 layered shark poses across Blue, Reef, Amber, Coral, Indigo, and Silver species" width="100%"></a><br>
+      <img src="assets/readme/icon-02-sharks.svg" width="16" height="16" alt="Breach shark species icon"> <b>02 · 12 × 6 Shark Taxonomy</b><br>
+      12 Kubai-layered poses color-coded into 6 pelagic shark species.<br>
+      12 款分层鲨鱼姿态 × 6 种远洋物种色阶编码信息语义。
+    </td>
+    <td width="33%" valign="top">
+      <a href="#variants"><img src="assets/readme/idea-03-variants.svg" alt="Comparison between Standard edition with dot matrix and Pure Glass zero-dots edition" width="100%"></a><br>
+      <img src="assets/readme/icon-03-variants.svg" width="16" height="16" alt="Sleeping mako silver shark icon"> <b>03 · Standard or Pure Glass</b><br>
+      Ship both **Standard** (dots + watermark) and **Pure (`-nodots`)** builds.<br>
+      同时提供带点阵水印标准版与零点阵纯净磨砂版。
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="#icons"><img src="assets/readme/idea-04-callouts.svg" alt="Stacked Obsidian callout cards with aligned 5-dot fade rails and 28 official aliases" width="100%"></a><br>
+      <img src="assets/readme/icon-04-callouts.svg" width="16" height="16" alt="Sonar reef jade shark icon"> <b>04 · 28 Official Callouts</b><br>
+      All 13 Obsidian families & aliases with header-aligned fade dot rails.<br>
+      全覆盖 13 大家族 28 个别名，附齐平渐隐点阵竖条与折合背鳍。
+    </td>
+    <td width="33%" valign="top">
+      <a href="#install"><img src="assets/readme/idea-05-fallback.svg" alt="Two-tier handoff diagram from Pure CSS :not(.kubai-icon) fallback to Companion Motion Plugin" width="100%"></a><br>
+      <img src="assets/readme/icon-05-fallback.svg" width="16" height="16" alt="Circle leopard amber shark icon"> <b>05 · Zero-Conflict Handoff</b><br>
+      Pure CSS works standalone; companion plugin upgrades SVGs live.<br>
+      纯 CSS 零依赖兜底，启用插件自动让位升级悬停动效。
+    </td>
+    <td width="33%" valign="top">
+      <a href="#architecture"><img src="assets/readme/idea-06-pipeline.svg" alt="Single tokens directory compiling into Obsidian, Typora 2.0 TOML, and Typora 1.x CSS" width="100%"></a><br>
+      <img src="assets/readme/icon-06-pipeline.svg" width="16" height="16" alt="Hammerhead coral shark icon"> <b>06 · One Token Source</b><br>
+      2 JSON token files emit 23 verified outputs across 3 editors.<br>
+      一套 Token 同步生成 Obsidian、Typora 2.0 与 Typora 1.x 全部产物。
+    </td>
+  </tr>
+</table>
 
-- **Typora 1.x**：下载 `pelagic-glass-typora-1.zip`，将 4 个 `.css` 文件复制到 Typora 主题目录（Windows 为 `%APPDATA%\Typora\themes\`），重启 Typora 后选择 **Pelagic Glass** / **Pelagic Glass Dark** / **Pelagic Glass Nodots**。
-- **Typora 2.0**：下载 `pelagic-glass-typora-2.zip`，将 4 个主题文件夹放入 Typora 2.0 主题目录重启即可。
+Built-in extras under the hood: **ANKS V2.2** File Explorer semantics (`Core/*`, `Topics/*/raw|sources|knowledge|outputs`, `Sidecar`, `Clippings`, `Now`, `.base`, `.canvas`, `.pdf`), **177** Obsidian & plugin UI icon mappings (including non-`lucide-` native classes, Crisp Launchpad/Tempo/Pulse/Now, and BRAT), `prefers-reduced-motion` support, and a live hot-reload preview studio.
 
-### 3. 本机源码构建与一键安装
+> **Status:** [`v0.1.0`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0) is published with pre-built assets (`23` verified build outputs, `98.2 KB` Obsidian plugin, BRAT-compatible root [`theme.css`](theme.css) + [`manifest.json`](manifest.json)). Typora 2.0 files validate cleanly against the official [`schemas/typora-theme-1.json`](schemas/typora-theme-1.json) spec; both Standard and Pure Glass (`-nodots`) builds are included in every release archive.
+
+<a id="install"></a>
+## Install
+
+Hand this prompt to your coding agent:
+
+```text
+Clone or download https://github.com/alexxhchen-nu/pelagic-glass (v0.1.0),
+verify with scripts/verify.mjs, and install Pelagic Glass into Typora themes
+and/or my Obsidian vault using scripts/install-local.mjs.
+```
+
+Or install manually in under 2 minutes:
+
+### Obsidian (BRAT or Release ZIP)
+
+1. **Via BRAT (recommended for updates)**: open **Settings -> Community plugins -> BRAT -> Add Beta Theme** and enter `alexxhchen-nu/pelagic-glass`.
+2. **Manual Theme install (Standard or Pure Glass)**: download `pelagic-glass-obsidian-theme.zip` (or `pelagic-glass-obsidian-theme-nodots.zip`) from [`v0.1.0`](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0), extract into `<vault>/.obsidian/themes/Pelagic Glass/` (or `Pelagic Glass Pure/`), then activate in **Appearance -> Themes**.
+3. **Companion Motion Plugin (optional)**: download `pelagic-glass-obsidian-plugin.zip`, extract into `<vault>/.obsidian/plugins/pelagic-glass-icons/`, and enable **Pelagic Glass Icons** to unlock layered hover micro-motion, **Dots Engine** writing pulse, and `` ```dots `` blocks.
+
+### Typora 1.x & Typora 2.0
+
+- **Typora 1.x**: download `pelagic-glass-typora-1.zip`, copy all 4 `.css` files (`pelagic-glass`, `-dark`, `-nodots`, `-dark-nodots`) into Typora's theme folder (Windows `%APPDATA%\Typora\themes\`; macOS `~/Library/Application Support/abnerworks.Typora/themes`), restart Typora, and pick a variant.
+- **Typora 2.0**: download `pelagic-glass-typora-2.zip` and copy all 4 theme folders (`pelagic-glass*` with `theme.toml` + `theme.css`) into Typora 2.0's themes folder.
+
+### Build & install from source
 
 ```powershell
 mise x node npm -- npm install
 mise x node npm -- npm run build
 mise x node -- node scripts/verify.mjs
-mise x node -- node scripts/preview-server.mjs
+mise x node -- node scripts/install-local.mjs --apply --obsidian-vault "<path-to-your-vault>"
 ```
 
-一键部署到本机 Typora 与指定 Obsidian Vault（先预览路径再 `--apply`）：
+Run `mise x node -- node scripts/preview-server.mjs` and open `http://127.0.0.1:4173` to inspect live light/dark blur sliders, all callout bar crafts, and the interactive `` ```dots `` generator.
 
-```powershell
-mise x node -- node scripts/install-local.mjs --dry-run --obsidian-vault "C:\Users\xiaohanchen\Vaults\agy-ANKS"
-mise x node -- node scripts/install-local.mjs --apply --obsidian-vault "C:\Users\xiaohanchen\Vaults\agy-ANKS"
-```
+<a id="variants"></a>
+## Variants & platform support
 
----
+| Edition | Canvas Backdrop | Callout Bar | Code Blocks | Built Targets |
+| --- | --- | --- | --- | --- |
+| **Standard** (`Pelagic Glass`) | Diagonal multi-color shark dot watermark + subtle `18px` dot grid | Aligned header-to-last-line fade dot rail (`6px` column) | Translucent glass + `18px` dot-grid texture | Obsidian · Typora 2.0 · Typora 1.x |
+| **Pure Glass** (`Pelagic Glass Pure` / `*-nodots`) | Clean ambient ocean slate (`#E6EDF6` / `#111824`), zero dots | Clean directional accent tint, zero vertical dot rail | Pure frosted glass surface, zero dot grid | Obsidian · Typora 2.0 · Typora 1.x |
 
-## Dots Engine 联动说明
+| Target | Light & Dark | Pure (`-nodots`) | Shark Icons | Dots Engine | Entry Artifact |
+| --- | --- | --- | --- | --- | --- |
+| **Obsidian Theme** | ✓ | ✓ | CSS Fallback (Callouts + UI + ANKS) | Static dot rail & grid | [`theme.css`](theme.css) |
+| **Obsidian Plugin** (`pelagic-glass-icons`) | ✓ | Honors CSS | Live DOM layered motion | Writing pulse + `` ```dots `` | [`packages/obsidian-kubai-icons/`](packages/obsidian-kubai-icons/src/main.ts) |
+| **Typora 2.0** | ✓ | ✓ | File tree + GitHub alerts | Static dot rail & grid | `dist/typora-2/pelagic-glass*/theme.toml` |
+| **Typora 1.x** | ✓ | ✓ | Folder/doc/checkbox + alerts | Static dot rail & grid | `dist/typora-1/pelagic-glass*.css` |
 
-在启用伴侣插件后：
-1. **状态栏写作脉搏灯**：底部状态栏显示 `16px` 点阵灯（`Idle -> Writing -> Saved` 平滑 morph）。
-2. **` ```dots ` 状态卡片**：在笔记中使用 `dots` 代码块嵌入点阵进度卡：
+<a id="icons"></a>
+## Icon system & Dots Engine
 
+- **Obsidian Core & Community Plugins (`177` classes)**: maps `lucide-*` navigation/settings/properties/Bases/Canvas icons, Obsidian native non-Lucide SVG classes (`sidebar-toggle-button-icon`, `links-coming-in`, `links-going-out`, `help`, `check-small`, `vault`, etc.), and active plugin icons (`crisp-launchpad`, `crisp-now`, `crisp-tempo`, `crisp-pulse`, `crisp-dsh`, `crisp-fe-*`, `BratIcon`), while explicitly excluding structural carets (`lucide-chevron-*`, `right-triangle`, `lucide-grip-vertical`, `.collapse-icon`).
+- **ANKS V2.2 File Explorer Taxonomy**: automatically badges `Core/` (`Concepts`, `Entities`, `Frameworks`, `Indexes`, `Methods`, `Shared-Sources`, `System`), `Topics/`, direct topic folders, topic 4-pack subfolders (`raw`, `sources`, `knowledge`, `outputs`), `Sidecar/`, `Clippings/`, `Now/`, `Start Here.md`, and `.base` / `.canvas` / `.pdf` / image files — in both pure CSS and the companion plugin.
+- **Dots Engine Blocks**: with the companion plugin enabled, the status bar renders a `16px` live writing pulse (`Idle` -> `Writing` -> `Saved`), and Markdown `` ```dots `` blocks render live frosted status cards:
+
+````markdown
 ```dots
 pattern: progressRing
 lattice: circle
 dot: round
-label: Pelagic Glass v0.1.0
-status: ready
+label: Pelagic Glass Release
+status: verified
 progress: 100%
 ```
+````
 
----
+<a id="architecture"></a>
+## Architecture
 
-## Credits & Licenses
+<p align="center">
+  <img src="assets/readme/architecture.svg" width="100%" alt="Pelagic Glass single-source tokens/palette.json and tokens/icons.json compiling into Obsidian, Typora 2.0, and Typora 1.x targets">
+</p>
 
-- **Icon Architecture & Layered Motion Grammar**: [Kubai Icons](https://github.com/kubai087/kubai-icons) (`kubai-icons` & `kubai-icons-static`) by [@kubai087](https://github.com/kubai087) — MIT License.
-- **Dot Matrix Engine**: [Dots Engine](https://dotsengine.dev/) by Dobroslav Radosavljevič — adapted zero-React pure-TS core under the MIT License with the Commons Clause (see [`packages/dots-engine-core/LICENSE-DOTS-ENGINE.md`](packages/dots-engine-core/LICENSE-DOTS-ENGINE.md)).
-- **Theme & Companion Plugin**: Xiaohan Chen ([@_axchen_](https://x.com/_axchen_)) — [`LICENSE`](LICENSE) (MIT).
+| Component | Verified Output | Notes |
+| --- | --- | --- |
+| Build verification ([`scripts/verify.mjs`](scripts/verify.mjs)) | **23 / 23 artifacts PASS** | Validates Typora 2.0 TOML schema, CSS tokens, zero-dots purity, and all icon rules |
+| Companion plugin bundle | **98.2 KB** CJS (`esbuild`) | Worker-free zero-React Dots Engine host + DOM `MutationObserver` |
+| Obsidian CSS deduplication | 1 SVG URI per `(pose, species)` | Exposed as `--kubai-shark-*` custom properties in `.theme-light` / `.theme-dark` |
+
+## Maintainer
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="180">
+      <a href="https://github.com/alexxhchen-nu"><img src="https://github.com/alexxhchen-nu.png?size=128" width="64" height="64" alt="Xiaohan Chen GitHub avatar"><br><sub><b>Xiaohan Chen</b><br>@alexxhchen-nu</sub></a>
+    </td>
+    <td valign="top">
+      Designed and maintained by <b>Xiaohan Chen</b> (<a href="https://x.com/_axchen_">@_axchen_</a>).<br><br>
+      Built around layered iconography grammar from <a href="https://github.com/kubai087/kubai-icons">Kubai Icons</a> and the dot-matrix animation core from <a href="https://dotsengine.dev/">Dots Engine</a>.
+    </td>
+  </tr>
+</table>
+
+## Learn more
+
+| | |
+| --- | --- |
+| **Tokens** | [`tokens/palette.json`](tokens/palette.json) · [`tokens/icons.json`](tokens/icons.json) · [`schemas/typora-theme-1.json`](schemas/typora-theme-1.json) |
+| **Builders** | [`scripts/build-themes.mjs`](scripts/build-themes.mjs) · [`scripts/build-plugin.mjs`](scripts/build-plugin.mjs) · [`scripts/verify.mjs`](scripts/verify.mjs) · [`scripts/install-local.mjs`](scripts/install-local.mjs) |
+| **Obsidian** | [`theme.css`](theme.css) · [`manifest.json`](manifest.json) · [`packages/obsidian-kubai-icons/`](packages/obsidian-kubai-icons/src/main.ts) |
+| **Releases** | [`v0.1.0` Release Assets](https://github.com/alexxhchen-nu/pelagic-glass/releases/tag/v0.1.0) · [Issue Tracker](https://github.com/alexxhchen-nu/pelagic-glass/issues) |
+| **Credits** | [Kubai Icons](https://github.com/kubai087/kubai-icons) by [@kubai087](https://github.com/kubai087) (MIT) · [Dots Engine](https://dotsengine.dev/) by Dobroslav Radosavljevič |
+
+## License
+
+- Theme suite, token pipeline, and Obsidian companion wrapper: [MIT License](LICENSE).
+- Adapted zero-React Dots Engine core (`packages/dots-engine-core/`): MIT License with the Commons Clause — see [`packages/dots-engine-core/LICENSE-DOTS-ENGINE.md`](packages/dots-engine-core/LICENSE-DOTS-ENGINE.md).
+- Shark icon design grammar: derived from [Kubai Icons](https://github.com/kubai087/kubai-icons) under the MIT License.
